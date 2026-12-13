@@ -37,13 +37,13 @@
 
 The rarer the whale, the deeper it hides. Dive, summon, and complete achievements in-game to uncover every silhouette!
 
-![Common Tier Preview](docs/images/whales_common.png)
+![Common Tier Preview](docs/images/whales_common_en.png)
 
-![Rare Tier Preview](docs/images/whales_rare.png)
+![Rare Tier Preview](docs/images/whales_rare_en.png)
 
-![Unique Tier Preview](docs/images/whales_unique.png)
+![Unique Tier Preview](docs/images/whales_unique_en.png)
 
-![Legendary Tier Preview](docs/images/whales_legendary.png)
+![Legendary Tier Preview](docs/images/whales_legendary_en.png)
 
 ---
 
