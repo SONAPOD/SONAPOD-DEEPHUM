@@ -184,12 +184,12 @@ Play full-screen directly from your home screen or desktop without an app store 
 > **Web Rewarded Ads Notice**  
 > **Google AdSense H5 Games Ads** review is currently in progress. Until approval is completed, ad-based rewards (Continue, 2x Pearls, Ad Daily Quest) are temporarily unavailable on the Web (PWA) version and will activate automatically once approved.
 
-### v1.0.2 (2026-12-13)
-- **Random Whale Nicknames & Guest Retention Policy**: New explorers automatically receive a unique whale-species nickname, and unlinked guest accounts inactive for 180+ days reset automatically.
-- **Official GitHub Guide & Exclusive Perk Whale**: Added the **Coding Explorer Beluga** via perk code `GITHUB`.
-- **5 Attendance-Unlocked Sanctuary Sea Themes**: `Sunlit Reef (Default) · Sunset Gold (3d) · Moonlit Sea (7d) · Aurora Glacier (15d) · Abyssal Galaxy (30d)`.
-- **Right-Handed Joystick Default & Mobile Title Fix**: Default joystick switched to the right side *(configurable in Settings)* and mobile opening logo anchored cleanly above the Beluga.
-- **54 Whales & Live Animations**: Bespoke Fever Awakening forms for all 12 Legendary whales (with Main Sanctuary showcase), live animated actions for Dracula Dolphin, Idol Irrawaddy, Metal Rocker, and Detective Sperm Whale, plus 8 real-world cetacean species and deep-sea Electric Eel (`1,000m+`) polish.
+### Latest Update — [v1.0.2 (2026-12-13)](docs/updates/v1.0.2.md)
+- **54 Whales & All 12 Legendary Fever Forms**: Added Dracula Dolphin, GitHub exclusive perk (`GITHUB`), 8 real-world cetaceans, and live animated actions.
+- **5 Attendance-Unlocked Sea Themes**: Unlock Sunset Gold (3d), Moonlit Sea (7d), Aurora Glacier (15d), and Abyssal Galaxy (30d) via login achievements.
+- **Controls & Quality of Life**: Right-side joystick default, mobile opening logo layout fix, random whale nicknames, and 6-month unlinked guest auto-reset.
+
+👉 **[View Full v1.0.2 Patch Notes](docs/updates/v1.0.2.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.md)**
 
 ---
 
