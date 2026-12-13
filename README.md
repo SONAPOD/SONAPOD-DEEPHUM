@@ -1,13 +1,19 @@
 <p align="center">
-  <img src="docs/images/deephum-icon.png" alt="DEEP HUM 아이콘" width="128" />
+  <img src="docs/images/deephum-hero-banner.png" alt="DEEP HUM — SONAPOD Studio" width="100%" />
 </p>
 
-<h1 align="center">DEEP HUM</h1>
-
 <p align="center">
-  <strong>SONAPOD Studio</strong>의 심해 공명 잠수 러너 게임<br/>
-  <a href="https://deephum.sonapod-studio.com"><strong>지금 바로 플레이 (Web / PWA) →</strong></a> ·
-  <a href="https://www.sonapod-studio.com">SONAPOD 공식 홈</a>
+  <a href="https://deephum.sonapod-studio.com">
+    <img src="docs/images/btn_play_ko.png" alt="지금 바로 플레이 (Web / PWA)" height="44" />
+  </a>
+  &nbsp;
+  <a href="https://www.sonapod-studio.com">
+    <img src="docs/images/btn_home_ko.png" alt="SONAPOD 공식 홈" height="44" />
+  </a>
+  &nbsp;
+  <a href="README.en.md">
+    <img src="docs/images/btn_lang_en.png" alt="English Version" height="44" />
+  </a>
 </p>
 
 <p align="center">
