@@ -215,9 +215,9 @@ Play full-screen directly from your home screen or desktop without an app store 
 > **Google AdSense H5 Games Ads** review is currently in progress. Until approval is completed, ad-based rewards (Continue, 2x Pearls, Ad Daily Quest) are temporarily unavailable on the Web (PWA) version and will activate automatically once approved.
 
 ### Latest Update — [v1.0.3 (2026-12-13)](docs/updates/v1.0.3.en.md)
-- **12 Illustrated Legendary Fever Auras & Unique Water Spouts**: Added 24 bespoke illustrated effects, fixed Dracula Fever face framing, and dressed Jekyll & Hyde Beluga in full Victorian outfits.
-- **6 Illustrated Sanctuary Sea Themes & Attendance Rebalance**: Added **Sakura Dawn Sea**, seamless sky-to-wave-to-underwater blending, and solid grounded ocean-floor terrain beneath the reef boulders. Attendance unlocks updated to `7d / 1m / 3m / 6m / 1y`.
-- **Standardized Rarity Colors & Polish**: Updated rarity colors (`Common Sky · Rare Blue · Unique Magenta · Legendary Gold`) and calmed main sanctuary pose-swap cadence.
+- **Illustrated Sanctuary Sea Themes & Attendance Rebalance**: Added **Sakura Dawn Sea**, hand-painted ocean waves, volumetric underwater light rays, and solid grounded ocean-floor terrain beneath the reef boulders. Attendance unlocks updated to `7d / 1m / 3m / 6m / 1y`.
+- **Gameplay & UX Upgrades**: Rainbow-blooming Legendary water spouts, continental shelf cliff drop-off on dive launch, fast 2-stage progressive loading screen, and per-tab quest badges with smart sorting.
+- **Standardized Rarity Colors & Frosted HUD**: Updated rarity colors (`Common Sky · Rare Blue · Unique Magenta · Legendary Gold`) and airy frosted-glass HUD cards.
 
 👉 **[View Full v1.0.3 Patch Notes](docs/updates/v1.0.3.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
 
