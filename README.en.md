@@ -126,7 +126,7 @@ Unlock special rewards purely through milestones—no Gacha required:
 | **Add 20 Friends** (`Ranking & Friends`) | **Idol Irrawaddy Dolphin** *(Unique · Live Wink & Musical Notes)* |
 | **Collect 30 Whales** (`Ruler of the Blue Sea` Achievement) | **Captain Humpback Whale** *(Legendary · 3-Ship Fleet Fever)* |
 | **Achievement Points** (`100 / 280 / 600 / 1,500 pts`) | Backpacker Porpoise · Hero Dolphin · Sailor Orca · **Hidden Legendary Whale** & Reef Treasures |
-| **Cumulative Login Days** (`3 / 7 / 15 / 30 Days`) | 4 Sanctuary Sea Themes (`Sunset Gold · Moonlit Sea · Aurora Glacier · Abyssal Galaxy`) |
+| **Cumulative Login Days** (`7d · 30d · 90d · 180d · 365d`) | 5 Sanctuary Sea Themes (`Sunset Gold · Sakura Dawn · Moonlit Sea · Aurora Glacier · Abyssal Galaxy`) |
 
 ---
 
@@ -186,8 +186,8 @@ Play full-screen directly from your home screen or desktop without an app store 
 > **Google AdSense H5 Games Ads** review is currently in progress. Until approval is completed, ad-based rewards (Continue, 2x Pearls, Ad Daily Quest) are temporarily unavailable on the Web (PWA) version and will activate automatically once approved.
 
 ### Latest Update — [v1.0.3 (2026-12-13)](docs/updates/v1.0.3.en.md)
-- **12 Illustrated Legendary Fever Auras & Unique Water Spouts**: Replaced vector effects with 24 bespoke illustrated effects (Captain's Ship Helm, Thor Lightning, Odin Runes, Dragon King Orbs, Dracula Blood Moon, etc.).
-- **5 Illustrated Sanctuary Sea Themes**: Upgraded all 5 Sea Themes with painted skies and harmonized seamless waves, caustics, kelp, and seabed palettes.
+- **12 Illustrated Legendary Fever Auras & Unique Water Spouts**: Added 24 bespoke illustrated effects, fixed Dracula Fever face framing, and dressed Jekyll & Hyde Beluga in full Victorian outfits.
+- **6 Illustrated Sanctuary Sea Themes & Attendance Rebalance**: Added **Sakura Dawn Sea**, seamless sky-to-wave-to-underwater blending, and solid grounded ocean-floor terrain beneath the reef boulders. Attendance unlocks updated to `7d / 1m / 3m / 6m / 1y`.
 - **Standardized Rarity Colors & Polish**: Updated rarity colors (`Common Sky · Rare Blue · Unique Magenta · Legendary Gold`) and calmed main sanctuary pose-swap cadence.
 
 👉 **[View Full v1.0.3 Patch Notes](docs/updates/v1.0.3.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
