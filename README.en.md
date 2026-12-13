@@ -167,18 +167,25 @@ Play full-screen directly from your home screen or desktop without an app store 
 
 ---
 
+## Data Retention Policy
+
+> [!IMPORTANT]
+> **6-Month Inactivity Auto-Reset for Unlinked Guest Accounts**  
+> Guest accounts **not linked to a Google Account** are **automatically reset after 6 months (180 days) of inactivity** from the last recorded session.
+
+- **How to Keep Your Progress Permanently**: Link your account via **`Settings → Google Account Link`** to automatically back up your whale codex, reef treasures, sea themes, and depth records to the cloud so you can restore anytime across devices. *(Also unlocks the **Starlight Cloud Dolphin** achievement reward!)*
+- **Leaderboard Cleanup**: Inactive records with 6+ months (180+ days) of inactivity are automatically filtered out from the Global TOP 20 leaderboard.
+
+---
+
 ## Changelog & Notices
 
 > [!NOTE]
 > **Web Rewarded Ads Notice**  
 > **Google AdSense H5 Games Ads** review is currently in progress. Until approval is completed, ad-based rewards (Continue, 2x Pearls, Ad Daily Quest) are temporarily unavailable on the Web (PWA) version and will activate automatically once approved.
 
-> [!IMPORTANT]
-> **Unlinked Guest Account Retention Policy**  
-> Guest accounts **not linked to a Google Account** are **automatically reset after 6 months (180 days) of inactivity**. To keep your whales and records permanently safe, please link your account via **`Settings → Google Account Link`** *(also unlocks the **Starlight Cloud Dolphin** achievement reward!)*.
-
 ### v1.0.2 (2026-12-13)
-- **6-Month Guest Inactivity Auto-Reset & Random Whale Nicknames**: New explorers automatically receive a unique whale-species nickname, and unlinked guest accounts inactive for 180+ days reset automatically.
+- **Random Whale Nicknames & Guest Retention Policy**: New explorers automatically receive a unique whale-species nickname, and unlinked guest accounts inactive for 180+ days reset automatically.
 - **Official GitHub Guide & Exclusive Perk Whale**: Added the **Coding Explorer Beluga** via perk code `GITHUB`.
 - **5 Attendance-Unlocked Sanctuary Sea Themes**: `Sunlit Reef (Default) · Sunset Gold (3d) · Moonlit Sea (7d) · Aurora Glacier (15d) · Abyssal Galaxy (30d)`.
 - **Right-Handed Joystick Default & Mobile Title Fix**: Default joystick switched to the right side *(configurable in Settings)* and mobile opening logo anchored cleanly above the Beluga.
