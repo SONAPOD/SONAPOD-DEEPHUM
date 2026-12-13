@@ -128,6 +128,19 @@ Unlock special rewards purely through milestones—no Gacha required:
 | **Achievement Points** (`100 / 280 / 600 / 1,500 pts`) | Backpacker Porpoise · Hero Dolphin · Sailor Orca · **Hidden Legendary Whale** & Reef Treasures |
 | **Cumulative Login Days** (`7d · 30d · 90d · 180d · 365d`) | 5 Sanctuary Sea Themes (`Sunset Gold · Sakura Dawn · Moonlit Sea · Aurora Glacier · Abyssal Galaxy`) |
 
+### Sanctuary Sea Theme Unlocks by Cumulative Login Days
+
+Customize your main Sanctuary's illustrated sky, waves, and seabed anytime under **`Studio → Sea Themes`**. *(Based on **cumulative** attendance days—missing a day never resets your progress.)*
+
+| Cumulative Logins | Unlocked Sea Theme | Rarity | Atmosphere |
+|---|---|---|---|
+| **Default** | **Sunlit Reef** | Common | Warm sunlit clouds & crystal turquoise coral sea |
+| **7 Days** | **Sunset Gold** | Rare | Golden sunset sky glowing across twilight waves |
+| **30 Days** *(1 Month)* | **Sakura Dawn** | Rare | Pastel pink dawn sky with drifting cherry blossom petals |
+| **90 Days** *(3 Months)* | **Moonlit Sea** | Unique | Luminous silver full moon & starry midnight ocean |
+| **180 Days** *(6 Months)* | **Aurora Glacier** | Unique | Shimmering emerald-violet Northern Lights over polar waters |
+| **365 Days** *(1 Year)* | **Abyssal Galaxy** | Legendary | Swirling Milky Way nebula & golden crescent moon over cosmic waters |
+
 ---
 
 ## GitHub Visitor Exclusive Whale
