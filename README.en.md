@@ -161,11 +161,23 @@ Customize your main Sanctuary's illustrated sky, waves, and seabed anytime under
 
 ## GitHub Visitor Exclusive Whale
 
-<p align="center">
-  <img src="docs/images/github_coder_beluga.png" alt="Coding Explorer Beluga" width="180" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="240">
+      <img src="docs/images/github_coder_beluga.png" alt="Coding Explorer Beluga - Normal Mode" width="185" /><br/>
+      <strong>Normal · Coding Mode</strong><br/>
+      <sub>Busy coding on a sleek GitHub laptop!</sub>
+    </td>
+    <td align="center" width="240">
+      <img src="docs/images/github_coder_beluga_fever.png" alt="Coding Explorer Beluga - Fever Mode" width="185" /><br/>
+      <strong>Fever · Coffee Break</strong><br/>
+      <sub>Switches to sipping warm coffee during Fever!</sub>
+    </td>
+  </tr>
+</table>
 
-As a thank-you for visiting the official DEEP HUM GitHub page, claim the exclusive **Coding Explorer Beluga** *(Unique)*!
+As a thank-you for visiting the official DEEP HUM GitHub page, claim the exclusive **Coding Explorer Beluga** *(Unique)*!  
+During normal swimming it codes on a **GitHub laptop**, and whenever **Fever Mode** activates it transforms into a cozy **coffee-break pose**!
 
 - **How to Claim**: Open DEEP HUM → **`Settings`** → **`Perk Code`** → enter **`GITHUB`**!
 
