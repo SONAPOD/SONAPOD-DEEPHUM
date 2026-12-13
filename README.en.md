@@ -26,14 +26,14 @@
 
 **DEEP HUM** is a **100% pure-skill deep-sea resonance runner** crafted by **SONAPOD Studio**. Dive as an adorable whale from sunlit coral reefs down into the pitch-black abyssal trench.
 
-- **54 Collectible Whales & Dolphins**: From real-world cetaceans to mythical & exclusive themed whales—including **12 Legendary Whales**, every single one with its own bespoke **Fever Awakening transformation**.
+- **Diverse Collectible Whales & Dolphins**: From real-world cetaceans to mythical & exclusive themed whales—including **Legendary Whales**, each with bespoke **Fever Awakening transformations & unique water spouts** (with more species continuously added!).
 - **Pure-Skill Gameplay (Zero Pay-to-Win)**: Every whale shares identical diving physics, speed, and oxygen rules. Depth records depend purely on steering skill and sonar harmony timing.
-- **Pod Territory & Attendance Sea Themes**: Customize your sanctuary pod, mount Reef Treasures for heart regeneration convenience, and unlock **5 Sanctuary Sea Themes** (Sunset Gold, Moonlit Sea, Aurora Glacier, Abyssal Galaxy) exclusively through cumulative login achievements.
+- **Pod Territory & Attendance Sea Themes**: Customize your sanctuary pod, mount Reef Treasures for heart regeneration convenience, and unlock illustrated **Sanctuary Sea Themes** (Sunset Gold, Sakura Dawn, Moonlit Sea, Aurora Glacier, Abyssal Galaxy) exclusively through cumulative login achievements.
 - **Google Cloud Sync**: Link your Google Account in Settings to back up and restore your collection and depth records across devices.
 
 ---
 
-## Whale Codex Preview (54 Species)
+## Whale Codex Preview
 
 The rarer the whale, the deeper it hides. Dive, summon, and complete achievements in-game to uncover every silhouette!
 
@@ -128,7 +128,23 @@ Unlock special rewards purely through milestones—no Gacha required:
 | **Achievement Points** (`100 / 280 / 600 / 1,500 pts`) | Backpacker Porpoise · Hero Dolphin · Sailor Orca · **Hidden Legendary Whale** & Reef Treasures |
 | **Cumulative Login Days** (`7d · 30d · 90d · 180d · 365d`) | 5 Sanctuary Sea Themes (`Sunset Gold · Sakura Dawn · Moonlit Sea · Aurora Glacier · Abyssal Galaxy`) |
 
+### 7-Day Daily Attendance Rewards
+
+Check in daily under **`Quests → Attendance`** to claim Pearls, Summon Tickets, and Heart Refills on a repeating 7-day cycle while building your cumulative login count:
+
+| Day | Attendance Reward |
+|---|---|
+| **Day 1** | Pearls **+150** |
+| **Day 2** | Pearls **+250** |
+| **Day 3** | Summon Ticket **+1** |
+| **Day 4** | Pearls **+300** |
+| **Day 5** | Pearls **+200** & **Full Heart Refill** |
+| **Day 6** | Pearls **+400** |
+| **Day 7** | Summon Tickets **+2** & Pearls **+300** |
+
 ### Sanctuary Sea Theme Unlocks by Cumulative Login Days
+
+![Sanctuary Sea Theme Attendance Rewards Preview](docs/images/sea_themes_preview_en.png)
 
 Customize your main Sanctuary's illustrated sky, waves, and seabed anytime under **`Studio → Sea Themes`**. *(Based on **cumulative** attendance days—missing a day never resets your progress.)*
 
