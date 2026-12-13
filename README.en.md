@@ -50,7 +50,7 @@ The rarer the whale, the deeper it hides. Dive, summon, and complete achievement
 ## How to Play
 
 ### 1. Your Pod Territory (Lobby)
-<img src="docs/images/guide_1.png" alt="Pod Territory Lobby" width="520" />
+<img src="docs/images/guide_1_en.png" alt="Pod Territory Lobby" width="520" />
 
 - Starting a dive costs **1 Heart**; a summon costs **500 Pearls or 1 Ticket**.
 - Open **Codex & Decor** to set 1 Lead whale + 5 Pod companions (or shuffle them with **Randomize Pod**).
@@ -59,7 +59,7 @@ The rarer the whale, the deeper it hides. Dive, summon, and complete achievement
 ---
 
 ### 2. Controls · Oxygen · Breathing
-<img src="docs/images/guide_2.png" alt="Controls and Oxygen" width="520" />
+<img src="docs/images/guide_2_en.png" alt="Controls and Oxygen" width="520" />
 
 - **Joystick (Default Right)**: Steer left/right to dodge hazards, **push down to accelerate**, and **pull up to slow down**. *(Switch left/right anytime in Settings or Pause.)*
 - **Sonar Button (2.5s Cooldown)**: Illuminates the dark abyss and resonates with coral reefs and wild whales.
@@ -68,7 +68,7 @@ The rarer the whale, the deeper it hides. Dive, summon, and complete achievement
 ---
 
 ### 3. Riding Updrafts to the Surface
-<img src="docs/images/guide_3.png" alt="Updrafts" width="520" />
+<img src="docs/images/guide_3_en.png" alt="Updrafts" width="520" />
 
 - Catch glowing **Updraft currents** whenever oxygen runs low to glide swiftly back to the surface.
 - After breathing at the surface (**100% O2** + sky bubble bonuses), you automatically dive right back down to your previous depth!
@@ -76,7 +76,7 @@ The rarer the whale, the deeper it hides. Dive, summon, and complete achievement
 ---
 
 ### 4. Sonar Echolocation & Harmony
-<img src="docs/images/guide_4.png" alt="Sonar and Harmony" width="520" />
+<img src="docs/images/guide_4_en.png" alt="Sonar and Harmony" width="520" />
 
 - Emit **Sonar pulses** in deep waters to reveal hidden creatures, treasures, and terrain.
 - Tap when the **Golden Harmony Ring** lights up near a coral or wild whale to earn bonus Pearls, O2, and massive Fever charge.
@@ -84,7 +84,7 @@ The rarer the whale, the deeper it hides. Dive, summon, and complete achievement
 ---
 
 ### 5. Chomper Fever
-<img src="docs/images/guide_5.png" alt="Chomper Fever" width="520" />
+<img src="docs/images/guide_5_en.png" alt="Chomper Fever" width="520" />
 
 - Each whale harmony grants **+50% Fever**—just **2 harmonies** trigger Fever immediately!
 - During Fever, plow safely right through hazards for bonus Pearls while **all 12 Legendary Whales** transform into their unique **Fever Awakening forms**.
@@ -92,7 +92,7 @@ The rarer the whale, the deeper it hides. Dive, summon, and complete achievement
 ---
 
 ### 6. Deep-Sea Fauna & Treasures
-<img src="docs/images/guide_6.png" alt="Deep-Sea Fauna and Treasures" width="520" />
+<img src="docs/images/guide_6_en.png" alt="Deep-Sea Fauna and Treasures" width="520" />
 
 - Discover layered marine ecosystems and treasure chests (`150m+`) as you descend.
 - Beyond **`1,000m` (Abyssal Trench)**, bioluminescent **Electric Eels** and Anglerfish light up the darkness.
@@ -100,7 +100,7 @@ The rarer the whale, the deeper it hides. Dive, summon, and complete achievement
 ---
 
 ### 7. Deep-Sea Hazards by Depth
-<img src="docs/images/guide_7.png" alt="Deep-Sea Hazards" width="520" />
+<img src="docs/images/guide_7_en.png" alt="Deep-Sea Hazards" width="520" />
 
 - **Jellyfish (`110m+`)**: Drains `-8%` O2 on contact.
 - **Ink Octopus (`360m+`)**: Drains `-5%` O2 and temporarily clouds your screen with ink.
@@ -109,7 +109,7 @@ The rarer the whale, the deeper it hides. Dive, summon, and complete achievement
 ---
 
 ### 8. Results · Continue · Progression
-<img src="docs/images/guide_8.png" alt="Results and Progression" width="520" />
+<img src="docs/images/guide_8_en.png" alt="Results and Progression" width="520" />
 
 - Once per dive, you can continue from the exact same depth with **+50% O2**.
 - Earn Achievement Points, Daily Quests, and Attendance rewards to unlock exclusive whales, reef treasures, and sea themes.
