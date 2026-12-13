@@ -124,7 +124,8 @@ Unlock special rewards purely through milestones—no Gacha required:
 |---|---|
 | **Link Google Account** (`Settings → Cloud Sync`) | **Starlight Cloud Dolphin** *(Unique)* + Automatic Cloud Backup |
 | **Add 20 Friends** (`Ranking & Friends`) | **Idol Irrawaddy Dolphin** *(Unique · Live Wink & Musical Notes)* |
-| **Achievement Points** (`100 / 280 / 600 / 1,200 / 1,500 pts`) | Backpacker Porpoise · Hero Dolphin · Sailor Orca · **2 Hidden Legendary Whales** & Reef Treasures |
+| **Collect 30 Whales** (`Ruler of the Blue Sea` Achievement) | **Captain Humpback Whale** *(Legendary · 3-Ship Fleet Fever)* |
+| **Achievement Points** (`100 / 280 / 600 / 1,500 pts`) | Backpacker Porpoise · Hero Dolphin · Sailor Orca · **Hidden Legendary Whale** & Reef Treasures |
 | **Cumulative Login Days** (`3 / 7 / 15 / 30 Days`) | 4 Sanctuary Sea Themes (`Sunset Gold · Moonlit Sea · Aurora Glacier · Abyssal Galaxy`) |
 
 ---
