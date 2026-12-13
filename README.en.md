@@ -170,14 +170,14 @@ Customize your main Sanctuary's illustrated sky, waves, and seabed anytime under
     </td>
     <td align="center" width="240">
       <img src="docs/images/github_coder_beluga_fever.png" alt="Coding Explorer Beluga - Fever Mode" width="185" /><br/>
-      <strong>Fever · Caffeine Boost</strong><br/>
-      <sub>Powers up with coffee to lock into deep coding focus!</sub>
+      <strong>Fever · Caffeine Burn</strong><br/>
+      <sub>Fuel the Fever with caffeine!</sub>
     </td>
   </tr>
 </table>
 
 As a thank-you for visiting the official DEEP HUM GitHub page, claim the exclusive **Coding Explorer Beluga** *(Unique)*!  
-During normal swimming it codes on a **GitHub laptop**, and whenever **Fever Mode** activates it fuels up with **coffee to lock into hyper-focused development**!
+During normal swimming it codes on a **GitHub laptop**, and whenever **Fever Mode** activates it grabs both coffee and laptop to **fuel the Fever with caffeine**!
 
 - **How to Claim**: Open DEEP HUM → **`Settings`** → **`Perk Code`** → enter **`GITHUB`**!
 
