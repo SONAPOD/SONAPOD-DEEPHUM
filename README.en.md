@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <code>Web (PWA)</code> Live Now · <code>iOS / iPadOS</code> App Store Coming Soon
+  <code>Web (PWA)</code> Test Service Live · <code>iOS / iPadOS</code> App Store Coming Soon
 </p>
 
 ---
@@ -223,8 +223,8 @@ Play full-screen directly from your home screen or desktop without an app store 
 ## Changelog & Notices
 
 > [!NOTE]
-> **Web Rewarded Ads Notice**  
-> **Google AdSense H5 Games Ads** review is currently in progress. Until approval is completed, ad-based rewards (Continue, 2x Pearls, Ad Daily Quest) are temporarily unavailable on the Web (PWA) version and will activate automatically once approved.
+> **Test Service Notice**  
+> **DEEP HUM** is currently running as a **Web (PWA) Test Service**. Some features may be temporarily unavailable or adjusted as we continue preparing for the full release.
 
 ### Latest Update — [v1.0.3 (2026-12-13)](docs/updates/v1.0.3.en.md)
 - **Illustrated Sanctuary Sea Themes & Attendance Rebalance**: Added **Sakura Dawn Sea**, hand-painted ocean waves, volumetric underwater light rays, and solid grounded ocean-floor terrain beneath the reef boulders. Attendance unlocks updated to `7d / 1m / 3m / 6m / 1y`.
