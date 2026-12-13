@@ -185,12 +185,12 @@ Play full-screen directly from your home screen or desktop without an app store 
 > **Web Rewarded Ads Notice**  
 > **Google AdSense H5 Games Ads** review is currently in progress. Until approval is completed, ad-based rewards (Continue, 2x Pearls, Ad Daily Quest) are temporarily unavailable on the Web (PWA) version and will activate automatically once approved.
 
-### Latest Update — [v1.0.2 (2026-12-13)](docs/updates/v1.0.2.en.md)
-- **54 Whales & All 12 Legendary Fever Forms**: Added Dracula Dolphin, GitHub exclusive perk (`GITHUB`), 8 real-world cetaceans, and live animated actions.
-- **5 Attendance-Unlocked Sea Themes**: Unlock Sunset Gold (3d), Moonlit Sea (7d), Aurora Glacier (15d), and Abyssal Galaxy (30d) via login achievements.
-- **Controls & Quality of Life**: Right-side joystick default, mobile opening logo layout fix, random whale nicknames, and 6-month unlinked guest auto-reset.
+### Latest Update — [v1.0.3 (2026-12-13)](docs/updates/v1.0.3.en.md)
+- **12 Illustrated Legendary Fever Auras & Unique Water Spouts**: Replaced vector effects with 24 bespoke illustrated effects (Captain's Ship Helm, Thor Lightning, Odin Runes, Dragon King Orbs, Dracula Blood Moon, etc.).
+- **5 Illustrated Sanctuary Sea Themes**: Upgraded all 5 Sea Themes with painted skies and harmonized seamless waves, caustics, kelp, and seabed palettes.
+- **Standardized Rarity Colors & Polish**: Updated rarity colors (`Common Sky · Rare Blue · Unique Magenta · Legendary Gold`) and calmed main sanctuary pose-swap cadence.
 
-👉 **[View Full v1.0.2 Patch Notes](docs/updates/v1.0.2.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
+👉 **[View Full v1.0.3 Patch Notes](docs/updates/v1.0.3.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
 
 ---
 
