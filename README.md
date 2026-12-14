@@ -217,20 +217,20 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="210">
-      <img src="docs/images/sunrise_humpback.png" alt="해돋이 혹등고래 (일반)" width="150" /><br/>
+    <td align="center" width="215">
+      <img src="docs/images/sunrise_humpback.png" alt="해돋이 혹등고래 (일반)" width="175" /><br/>
       <strong>🥇 TOP 5 · 해돋이 혹등고래</strong><br/>
       <sub>전설 · 3종 모두 지급</sub>
     </td>
-    <td align="center" width="210">
-      <img src="docs/images/red_sheep_porpoise.png" alt="붉은 양 상괭이" width="150" /><br/>
-      <strong>🥈 TOP 30 · 붉은 양 상괭이</strong><br/>
-      <sub>유니크 · 유니크+레어 지급</sub>
+    <td align="center" width="215">
+      <img src="docs/images/sunrise_humpback_fever_showcase.png" alt="해돋이 혹등고래 피버 각성 변신 이펙트" width="175" /><br/>
+      <strong>⚡ 피버 각성 변신</strong><br/>
+      <sub>새해 첫 태양 전용 각성 이펙트</sub>
     </td>
-    <td align="center" width="210">
-      <img src="docs/images/beanie_white_sided.png" alt="방울 털모자 낫돌고래" width="150" /><br/>
-      <strong>🥉 다이브 10회 · 방울 털모자 낫돌고래</strong><br/>
-      <sub>레어 · 시즌 중 10회 달성 즉시 획득</sub>
+    <td align="center" width="215">
+      <img src="docs/images/sunrise_humpback_spout_showcase.png" alt="해돋이 혹등고래 고유 일출 물뿜기 이펙트" width="175" /><br/>
+      <strong>🌅 고유 일출 물뿜기</strong><br/>
+      <sub>수면 호흡 시 일출 아치 물뿜기</sub>
     </td>
   </tr>
 </table>
@@ -238,14 +238,14 @@
 <table align="center">
   <tr>
     <td align="center" width="260">
-      <img src="docs/images/sunrise_humpback_fever_showcase.png" alt="해돋이 혹등고래 피버 각성 & 일출 이펙트" width="210" /><br/>
-      <strong>⚡ 해돋이 혹등고래 · 피버 각성 변신</strong><br/>
-      <sub>새해 첫 태양이 솟아오르는 전용 각성 이펙트</sub>
+      <img src="docs/images/red_sheep_porpoise.png" alt="붉은 양 상괭이" width="165" /><br/>
+      <strong>🥈 TOP 30 · 붉은 양 상괭이</strong><br/>
+      <sub>유니크 · 2027 정미년 (유니크+레어 지급)</sub>
     </td>
     <td align="center" width="260">
-      <img src="docs/images/sunrise_humpback_spout_showcase.png" alt="해돋이 혹등고래 고유 일출 물뿜기 이펙트" width="210" /><br/>
-      <strong>🌅 해돋이 혹등고래 · 고유 일출 물뿜기</strong><br/>
-      <sub>수면 호흡 시 피어오르는 일출 아치 물뿜기</sub>
+      <img src="docs/images/beanie_white_sided.png" alt="방울 털모자 낫돌고래" width="165" /><br/>
+      <strong>🥉 다이브 10회 · 방울 털모자 낫돌고래</strong><br/>
+      <sub>레어 · 시즌 중 10회 달성 즉시 획득</sub>
     </td>
   </tr>
 </table>
