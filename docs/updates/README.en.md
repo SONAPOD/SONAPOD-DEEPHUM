@@ -6,7 +6,8 @@ Complete version-by-version release notes for **DEEP HUM**.
 
 | Version | Release Date | Highlights | Patch Notes |
 |---|---|---|---|
-| **v1.0.4** *(Latest)* | 2026-12-14 | Instant Sync on Settings/Rewards/Gacha & Safe Google Linking · Owned-First Codex Sorting · Friend/Ranker Sea Themes · Coding Beluga Fever & Faster Spout Bloom | [Read v1.0.4 Notes →](v1.0.4.en.md) |
+| **v1.0.5** *(Latest)* | 2026-12-14 | 2027 New Year Season Pre-Patch (Jan 1–Feb 10 · Separate Season Ranking & 3 Whales) · Fever Gauge Refill · Hit Vibration & Pause Sound/Vibration Toggles · Ergonomic Controls · 30s Fast Rankings | [Read v1.0.5 Notes →](v1.0.5.en.md) |
+| **v1.0.4** | 2026-12-14 | Christmas Limited Event (~Dec 31) · Instant Sync & Safe Google Linking · Owned-First Codex Sorting · Friend/Ranker Sea Themes · Coding Beluga Renewal | [Read v1.0.4 Notes →](v1.0.4.en.md) |
 | **v1.0.3** | 2026-12-13 | Illustrated Sea Themes (Painted Waves, Volumetric Rays & Seabed, 7d–1y Login) · Unique Spouts · Progressive Loader · Quest Tab Badges · Standard Rarity Colors | [Read v1.0.3 Notes →](v1.0.3.en.md) |
 | **v1.0.2** | 2026-12-13 | New Real-World Whales · Legendary Fever Forms · Attendance Sea Themes · GitHub Perk (`GITHUB`) · Right-Side Joystick Default | [Read v1.0.2 Notes →](v1.0.2.en.md) |
 | **v1.0.1** | 2026-12-10 | Google Account Cloud Backup & Restore · Global TOP 20 Leaderboard · Reef Treasure Heart System | [Read v1.0.1 Notes →](v1.0.1.en.md) |

@@ -314,13 +314,13 @@ Play full-screen directly from your home screen or desktop without an app store 
 > **Test Service Notice**  
 > **DEEP HUM** is currently running as a **Web (PWA) Test Service**. Some features may be temporarily unavailable or adjusted as we continue preparing for the full release.
 
-### Latest Update — [v1.0.4 (2026-12-14)](docs/updates/v1.0.4.en.md)
-- **🎄 2026 Christmas Limited Event (~Dec 31)**: Link Google and log in before Dec 31 to automatically unlock **Santa Whale (Unique), Rudolph Dolphin (Unique), and the Snowy Arctic Santa Village Sea Theme**!
-- **Instant Cloud Sync & Safe Google Linking**: Immediate cloud sync on settings changes, dive/quest rewards, and gacha results, plus a **`Sync Now`** button, cached-session auto-restore, and conflict warning dialog.
-- **Owned-First Codex Sorting & Friend/Ranker Sea Themes**: Owned/equipped items now appear first across all tabs, and visiting friends or Global TOP 20 rankers displays their actual equipped Sea Theme background.
-- **Coding Beluga Renewal & Spout Polish**: Updated Coding Explorer Beluga laptop/caffeine-fever poses, faster vivid Legendary spout bloom, and adjective random nicknames.
+### Latest Update — [v1.0.5 (2026-12-14)](docs/updates/v1.0.5.en.md)
+- **🌅 2027 New Year Season Pre-Patch (`Jan 1 – Feb 10`)**: New dedicated **`🗓️ Monthly Season`** tab completely separate from All-Time leaderboards, pre-loading all 3 seasonal whales (**TOP 5 Legendary `Sunrise Humpback` · TOP 30 Unique `Red Sheep Porpoise` · 10 Dives Rare `Pom-Pom Beanie Dolphin`**).
+- **⚡ Active Fever Gauge Extension**: Wild Whale Harmony (`+50%`), Krill, Treasure Chests, Coral Harmony, and Pearls now refill remaining Fever gauge & duration while Fever is active.
+- **📳 Hit Vibration & Ergonomic Controls**: Added tactile hit vibration, **Sound (ON/OFF)** & **Vibration (ON/OFF)** switches in both `Settings` and `Pause`, and raised Joystick/Sonar buttons into the natural smartphone thumb zone.
+- **🏆 30s Fast Rankings & Event Popup**: Reduced leaderboard cache to `30s` with a manual Refresh button, plus a Google Account Link Event startup popup (`Don't show again` supported).
 
-👉 **[View Full v1.0.4 Patch Notes](docs/updates/v1.0.4.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
+👉 **[View Full v1.0.5 Patch Notes](docs/updates/v1.0.5.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
 
 ---
 
