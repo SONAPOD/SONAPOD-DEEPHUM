@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <code>Web (PWA)</code> Test Service Live · <code>iOS / iPadOS</code> App Store Coming Soon
+  <code>Web (PWA)</code> Test Service Live · <code>Android</code> Galaxy Store Coming Soon · <code>iOS / iPadOS</code> App Store Coming Soon
 </p>
 
 ---
@@ -183,10 +183,10 @@ During normal swimming it codes on a **GitHub laptop**, and whenever **Fever Mod
 
 ---
 
-## iOS / iPadOS (App Store)
+## Upcoming Mobile Apps (Galaxy Store · App Store)
 
-- The native **iOS / iPadOS App Store** release is **coming soon**.
-- While waiting, you can install the **Web PWA** via Safari right now for a full-screen app experience—and link your **Google Account** so your collection carries over seamlessly to the App Store release.
+- Native mobile releases for **Android (Samsung Galaxy Store)** and **iOS / iPadOS (App Store)** are **coming soon**.
+- While waiting, you can install the **Web PWA** via Safari, Chrome, or Samsung Internet for a full-screen app experience—and link your **Google Account** so your collection carries over seamlessly to Galaxy Store and App Store releases.
 
 ---
 
@@ -226,12 +226,12 @@ Play full-screen directly from your home screen or desktop without an app store 
 > **Test Service Notice**  
 > **DEEP HUM** is currently running as a **Web (PWA) Test Service**. Some features may be temporarily unavailable or adjusted as we continue preparing for the full release.
 
-### Latest Update — [v1.0.3 (2026-12-13)](docs/updates/v1.0.3.en.md)
-- **Illustrated Sanctuary Sea Themes & Attendance Rebalance**: Added **Sakura Dawn Sea**, hand-painted ocean waves, volumetric underwater light rays, and solid grounded ocean-floor terrain beneath the reef boulders. Attendance unlocks updated to `7d / 1m / 3m / 6m / 1y`.
-- **Gameplay & UX Upgrades**: Rainbow-blooming Legendary water spouts, continental shelf cliff drop-off on dive launch, fast 2-stage progressive loading screen, and per-tab quest badges with smart sorting.
-- **Standardized Rarity Colors & Frosted HUD**: Updated rarity colors (`Common Sky · Rare Blue · Unique Magenta · Legendary Gold`) and airy frosted-glass HUD cards.
+### Latest Update — [v1.0.4 (2026-12-14)](docs/updates/v1.0.4.en.md)
+- **Instant Cloud Sync & Safe Google Linking**: Immediate cloud sync on settings changes, dive/quest rewards, and gacha results, plus a **`Sync Now`** button, cached-session auto-restore, and conflict warning dialog.
+- **Owned-First Codex Sorting & Friend/Ranker Sea Themes**: Owned/equipped items now appear first across all tabs, and visiting friends or Global TOP 20 rankers displays their actual equipped Sea Theme background.
+- **Coding Beluga Renewal & Spout Polish**: Updated Coding Explorer Beluga laptop/caffeine-fever poses, faster vivid Legendary spout bloom, adjective random nicknames, and our **Web · Galaxy Store · App Store** 3-platform roadmap.
 
-👉 **[View Full v1.0.3 Patch Notes](docs/updates/v1.0.3.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
+👉 **[View Full v1.0.4 Patch Notes](docs/updates/v1.0.4.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
 
 ---
 

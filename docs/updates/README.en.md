@@ -6,7 +6,8 @@ Complete version-by-version release notes for **DEEP HUM**.
 
 | Version | Release Date | Highlights | Patch Notes |
 |---|---|---|---|
-| **v1.0.3** *(Latest)* | 2026-12-13 | Illustrated Sea Themes (Painted Waves, Volumetric Rays & Seabed, 7d–1y Login) · Unique Spouts · Progressive Loader · Quest Tab Badges · Standard Rarity Colors | [Read v1.0.3 Notes →](v1.0.3.en.md) |
+| **v1.0.4** *(Latest)* | 2026-12-14 | Instant Sync on Settings/Rewards/Gacha & Safe Google Linking · Owned-First Codex Sorting · Friend/Ranker Sea Themes · Coding Beluga Fever & Faster Spout Bloom · 3-Platform Roadmap | [Read v1.0.4 Notes →](v1.0.4.en.md) |
+| **v1.0.3** | 2026-12-13 | Illustrated Sea Themes (Painted Waves, Volumetric Rays & Seabed, 7d–1y Login) · Unique Spouts · Progressive Loader · Quest Tab Badges · Standard Rarity Colors | [Read v1.0.3 Notes →](v1.0.3.en.md) |
 | **v1.0.2** | 2026-12-13 | New Real-World Whales · Legendary Fever Forms · Attendance Sea Themes · GitHub Perk (`GITHUB`) · Right-Side Joystick Default | [Read v1.0.2 Notes →](v1.0.2.en.md) |
 | **v1.0.1** | 2026-12-10 | Google Account Cloud Backup & Restore · Global TOP 20 Leaderboard · Reef Treasure Heart System | [Read v1.0.1 Notes →](v1.0.1.en.md) |
 | **v1.0.0** | 2026-12-08 | DEEP HUM Web (PWA) Official Launch | [Read v1.0.0 Notes →](v1.0.0.en.md) |
