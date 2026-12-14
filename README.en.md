@@ -159,6 +159,33 @@ Customize your main Sanctuary's illustrated sky, waves, and seabed anytime under
 
 ---
 
+## 🎄 2026 Christmas Limited Event (Through Dec 31)
+
+<table align="center">
+  <tr>
+    <td align="center" width="180">
+      <img src="docs/images/santa_whale.png" alt="Santa Whale" width="150" /><br/>
+      <strong>Santa Whale</strong><br/>
+      <sub>Unique · Holiday Limited</sub>
+    </td>
+    <td align="center" width="180">
+      <img src="docs/images/rudolph_dolphin.png" alt="Rudolph Dolphin" width="150" /><br/>
+      <strong>Rudolph Dolphin</strong><br/>
+      <sub>Unique · Holiday Limited</sub>
+    </td>
+    <td align="center" width="240">
+      <img src="docs/images/sky_santa_village.jpg" alt="Snowy Arctic Santa Village Sea Theme" width="220" /><br/>
+      <strong>Arctic Santa Village Sea</strong><br/>
+      <sub>Snowing Limited Sanctuary Theme</sub>
+    </td>
+  </tr>
+</table>
+
+Link your **Google Account** and log in on or before **December 31, 2026** to automatically receive all 3 limited holiday gifts for free: **Santa Whale *(Unique)*, Rudolph Dolphin *(Unique)*, and the Snowy Arctic Santa Village Sea Theme**!  
+*(Already linked? Just open the game during the event to claim all 3 automatically!)*
+
+---
+
 ## GitHub Visitor Exclusive Whale
 
 <table align="center">
@@ -227,6 +254,7 @@ Play full-screen directly from your home screen or desktop without an app store 
 > **DEEP HUM** is currently running as a **Web (PWA) Test Service**. Some features may be temporarily unavailable or adjusted as we continue preparing for the full release.
 
 ### Latest Update — [v1.0.4 (2026-12-14)](docs/updates/v1.0.4.en.md)
+- **🎄 2026 Christmas Limited Event (~Dec 31)**: Link Google and log in before Dec 31 to automatically unlock **Santa Whale (Unique), Rudolph Dolphin (Unique), and the Snowy Arctic Santa Village Sea Theme**!
 - **Instant Cloud Sync & Safe Google Linking**: Immediate cloud sync on settings changes, dive/quest rewards, and gacha results, plus a **`Sync Now`** button, cached-session auto-restore, and conflict warning dialog.
 - **Owned-First Codex Sorting & Friend/Ranker Sea Themes**: Owned/equipped items now appear first across all tabs, and visiting friends or Global TOP 20 rankers displays their actual equipped Sea Theme background.
 - **Coding Beluga Renewal & Spout Polish**: Updated Coding Explorer Beluga laptop/caffeine-fever poses, faster vivid Legendary spout bloom, and adjective random nicknames.
