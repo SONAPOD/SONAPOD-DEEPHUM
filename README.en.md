@@ -203,6 +203,11 @@ Customize your main Sanctuary's illustrated sky, waves, and seabed anytime under
 Link your **Google Account** and log in on or before **December 31, 2026** to automatically receive all 3 limited holiday gifts for free: **Santa Whale *(Unique)*, Rudolph Dolphin *(Unique)*, and the Snowy Arctic Santa Village Sea Theme**!  
 *(Already linked? Just open the game during the event to claim all 3 automatically!)*
 
+<p align="center">
+  <img src="docs/images/santa_village_ingame_preview.png" alt="Arctic Santa Village Sea Theme with Santa Whale and Rudolph Dolphin in-game" width="320" /><br/>
+  <sub>❄️ Live in-game preview: Snowy Arctic Santa Village Sea + Santa Whale + Rudolph Dolphin</sub>
+</p>
+
 ---
 
 ## 🌅 2027 New Year Season Preview (Jan 1 – Feb 10)
