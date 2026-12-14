@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <code>Web (PWA)</code> 테스트 서비스 중 · <code>Android</code> Galaxy Store 출시 예정 · <code>iOS / iPadOS</code> App Store 출시 예정
+  <code>Web (PWA)</code> 테스트 서비스 중 · <code>iOS / iPadOS</code> App Store 출시 예정
 </p>
 
 ---
@@ -183,10 +183,10 @@ DEEP HUM 공식 안내 페이지를 방문해 주신 탐험가님께 드리는 �
 
 ---
 
-## 모바일 앱 출시 예정 (Galaxy Store · App Store)
+## iOS / iPadOS (App Store)
 
-- **Android (Samsung Galaxy Store)** 및 **iOS / iPadOS (App Store)** 정식 버전 출시 예정입니다.
-- 정식 출시 전에도 모바일 브라우저(Safari · Chrome · 삼성 인터넷)에서 아래 PWA 설치 방법으로 홈 화면에 추가해 전체 화면 앱처럼 바로 플레이하실 수 있으며, **Google 계정 연동**을 해 두시면 추후 Galaxy Store / App Store 정식 버전에서도 동일한 기록으로 이어서 즐기실 수 있습니다.
+- **iOS · iPadOS App Store 정식 버전 출시 예정**입니다.
+- 정식 출시 전에도 iPhone/iPad **Safari** 및 Android **Chrome · 삼성 인터넷**에서 아래 PWA 설치 방법으로 홈 화면에 추가해 전체 화면 앱처럼 바로 플레이하실 수 있으며, **Google 계정 연동**을 해 두시면 추후 App Store 정식 버전에서도 동일한 기록으로 이어서 즐기실 수 있습니다.
 
 ---
 
@@ -231,7 +231,7 @@ DEEP HUM 공식 안내 페이지를 방문해 주신 탐험가님께 드리는 �
 ### 최신 업데이트 — [v1.0.4 (2026-12-14)](docs/updates/v1.0.4.md)
 - **즉시 클라우드 동기화 & 구글 연동 안전성 강화**: 설정 변경 · 다이브/퀘스트 보상 획득 · 소환 결과 확정 시 즉시 동기화, `지금 동기화` 버튼 추가, 캐시 연동 자동 복원 및 기존 계정 삭제 경고·선택 다이얼로그 적용
 - **도감 보유 우선 정렬 & 친구/랭커 해역 배경**: 고래 도감·해역·암초·효과 탭 보유 항목 우선 정렬, 친구 및 글로벌 TOP 20 랭커 무리 영역 방문 시 설정한 해역 테마 그대로 표시
-- **코딩 탐험가 벨루가 리뉴얼 & 전설 물뿜기 개선**: 노트북/카페인 피버 연출 개편, 전설 물뿜기 빠른 개화·선명도 개선, 수식어 랜덤 닉네임 및 **Web · Galaxy Store · App Store** 3대 출시 루트 안내
+- **코딩 탐험가 벨루가 리뉴얼 & 전설 물뿜기 개선**: 노트북/카페인 피버 연출 개편, 전설 물뿜기 빠른 개화·선명도 개선, 수식어 랜덤 닉네임 도입
 
 👉 **[v1.0.4 전체 패치노트 보기](docs/updates/v1.0.4.md)** · **[이전 버전 전체 기록 보기 (`docs/updates/`)](docs/updates/README.md)**
 
