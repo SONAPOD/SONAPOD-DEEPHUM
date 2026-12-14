@@ -205,6 +205,43 @@
 
 ---
 
+## 🌅 2027 신년 시즌 프리뷰 (1월 1일 ~ 2월 10일)
+
+**2027년 1월 1일 0시 ~ 2월 10일**까지 진행되는 **정미년(붉은 양의 해) · 새해 일출 시즌**입니다!  
+시즌 순위는 기존 **역대 전체 랭킹과 완전히 별도**로 집계되어, 모든 탐험가가 새해 첫날 0m부터 공정하게 경쟁할 수 있습니다.
+
+<table align="center">
+  <tr>
+    <td align="center" width="190">
+      <img src="docs/images/sunrise_humpback.png" alt="해돋이 혹등고래 (일반)" width="150" /><br/>
+      <strong>🥇 TOP 5 · 해돋이 혹등고래</strong><br/>
+      <sub>전설 · 3종 모두 지급</sub>
+    </td>
+    <td align="center" width="190">
+      <img src="docs/images/sunrise_humpback_fever.png" alt="해돋이 혹등고래 (피버 각성)" width="150" /><br/>
+      <strong>⚡ 피버 각성 모습</strong><br/>
+      <sub>고유 일출 물뿜기 & 각성 변신</sub>
+    </td>
+    <td align="center" width="190">
+      <img src="docs/images/red_sheep_porpoise.png" alt="붉은 양 상괭이" width="150" /><br/>
+      <strong>🥈 TOP 30 · 붉은 양 상괭이</strong><br/>
+      <sub>유니크 · 유니크+레어 지급</sub>
+    </td>
+    <td align="center" width="190">
+      <img src="docs/images/beanie_white_sided.png" alt="방울 털모자 낫돌고래" width="150" /><br/>
+      <strong>🥉 다이브 10회 · 방울 털모자 낫돌고래</strong><br/>
+      <sub>레어 · 시즌 중 10회 달성 즉시 획득</sub>
+    </td>
+  </tr>
+</table>
+
+- **🥇 TOP 5 (1~5위)**: 전설 **해돋이 혹등고래** + 유니크 **붉은 양 상괭이** + 레어 **방울 털모자 낫돌고래** *(3종 모두 지급)*
+- **🥈 TOP 30 (6~30위)**: 유니크 **붉은 양 상괭이** + 레어 **방울 털모자 낫돌고래** *(2종 지급)*
+- **🥉 시즌 다이브 10회 달성**: 레어 **방울 털모자 낫돌고래** *(시즌 기간 중 10회 달성 시 랭킹 보드에서 즉시 수령!)*
+- *(시즌 고래는 뽑기에서 등장하지 않는 시즌 한정 보상이며, 2월 10일 종료 후 다음 접속 시 최종 순위에 따라 자동 정산·지급됩니다.)*
+
+---
+
 ## GitHub 방문 특전 고래
 
 <table align="center">

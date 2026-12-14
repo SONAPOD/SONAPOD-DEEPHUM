@@ -205,6 +205,43 @@ Link your **Google Account** and log in on or before **December 31, 2026** to au
 
 ---
 
+## 🌅 2027 New Year Season Preview (Jan 1 – Feb 10)
+
+Welcome the **Year of the Red Sheep & First Sunrise** in DEEP HUM's **2027 New Year Season (`Jan 1 – Feb 10, 2027`)**!  
+Season rankings are tracked **completely separately from All-Time leaderboards**, so every explorer starts fresh from `0m` on New Year's Day.
+
+<table align="center">
+  <tr>
+    <td align="center" width="190">
+      <img src="docs/images/sunrise_humpback.png" alt="Sunrise Humpback Whale" width="150" /><br/>
+      <strong>🥇 TOP 5 · Sunrise Humpback</strong><br/>
+      <sub>Legendary · Receives All 3</sub>
+    </td>
+    <td align="center" width="190">
+      <img src="docs/images/sunrise_humpback_fever.png" alt="Sunrise Humpback Fever Form" width="150" /><br/>
+      <strong>⚡ Fever Awakening Form</strong><br/>
+      <sub>Bespoke Sunrise Spout & Transformation</sub>
+    </td>
+    <td align="center" width="190">
+      <img src="docs/images/red_sheep_porpoise.png" alt="Red Sheep Porpoise" width="150" /><br/>
+      <strong>🥈 TOP 30 · Red Sheep Porpoise</strong><br/>
+      <sub>Unique · Unique + Rare</sub>
+    </td>
+    <td align="center" width="190">
+      <img src="docs/images/beanie_white_sided.png" alt="Pom-Pom Beanie Dolphin" width="150" /><br/>
+      <strong>🥉 10 Dives · Pom-Pom Beanie Dolphin</strong><br/>
+      <sub>Rare · Instant Claim at 10 Dives</sub>
+    </td>
+  </tr>
+</table>
+
+- **🥇 TOP 5 (Ranks 1–5)**: Legendary **Sunrise Humpback Whale** + Unique **Red Sheep Porpoise** + Rare **Pom-Pom Beanie Dolphin** *(all 3!)*
+- **🥈 TOP 30 (Ranks 6–30)**: Unique **Red Sheep Porpoise** + Rare **Pom-Pom Beanie Dolphin**
+- **🥉 10 Season Dives**: Rare **Pom-Pom Beanie Dolphin** *(claim immediately in the Season Ranking tab upon reaching 10 dives!)*
+- *(Season whales are exclusive milestone rewards—never in Gacha—and final rank rewards are settled automatically upon logging in after Feb 10.)*
+
+---
+
 ## GitHub Visitor Exclusive Whale
 
 <table align="center">
