@@ -182,18 +182,25 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="180">
-      <img src="docs/images/santa_whale.png" alt="산타 고래" width="150" /><br/>
+    <td align="center" width="185">
+      <img src="docs/images/santa_whale.png" alt="산타 고래" width="145" /><br/>
       <strong>산타 고래</strong><br/>
       <sub>유니크 · 크리스마스 한정</sub>
     </td>
-    <td align="center" width="180">
-      <img src="docs/images/rudolph_dolphin.png" alt="루돌프 돌고래" width="150" /><br/>
+    <td align="center" width="185">
+      <img src="docs/images/rudolph_dolphin.png" alt="루돌프 돌고래" width="145" /><br/>
       <strong>루돌프 돌고래</strong><br/>
       <sub>유니크 · 크리스마스 한정</sub>
     </td>
-    <td align="center" width="240">
-      <img src="docs/images/sky_santa_village.jpg" alt="눈오는 북극 산타마을 해역" width="220" /><br/>
+    <td align="center" rowspan="2" width="235">
+      <img src="docs/images/santa_village_ingame_preview.png" alt="북극 산타마을 해역 · 산타 고래 · 루돌프 돌고래 전체 적용 예시" width="215" /><br/>
+      <strong>❄️ 전체 적용 예시</strong><br/>
+      <sub>실제 게임 적용 화면</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="docs/images/sky_santa_village.jpg" alt="눈오는 북극 산타마을 해역" width="350" /><br/>
       <strong>북극 산타마을 해역</strong><br/>
       <sub>눈이 내리는 한정 특전 배경</sub>
     </td>
@@ -202,11 +209,6 @@
 
 **2026년 12월 31일까지** **Google 계정을 연동하고 게임에 접속**하신 모든 탐험가님께 **산타 고래 *(유니크)* · 루돌프 돌고래 *(유니크)* · 눈오는 북극 산타마을 해역** 3종을 즉시 무료 지급해 드립니다!  
 *(이미 구글 계정이 연동된 상태라면 이벤트 기간 중 접속 즉시 자동 지급됩니다.)*
-
-<p align="center">
-  <img src="docs/images/santa_village_ingame_preview.png" alt="북극 산타마을 해역 · 산타 고래 · 루돌프 돌고래 실제 게임 화면" width="320" /><br/>
-  <sub>❄️ 북극 산타마을 해역 + 산타 고래 + 루돌프 돌고래 실제 게임 적용 화면</sub>
-</p>
 
 ---
 
