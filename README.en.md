@@ -17,7 +17,10 @@
 </p>
 
 <p align="center">
-  <code>Web (PWA)</code> Test Service Live · <code>iOS / iPadOS</code> App Store Coming Soon
+  <code>Web (PWA)</code> Test Service Live · <code>iOS / iPadOS</code> App Store Coming Soon<br/>
+  <a href="https://youtu.be/sGa92k5OT9s"><strong>▶ Watch Official Promo Video (YouTube)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/channel/UCebNFGfK01jqyx_ACOleDFQ"><strong>SONAPOD Official YouTube Channel ↗</strong></a>
 </p>
 
 ---
@@ -30,6 +33,22 @@
 - **Pure-Skill Gameplay (Zero Pay-to-Win)**: Every whale shares identical diving physics, speed, and oxygen rules. Depth records depend purely on steering skill and sonar harmony timing.
 - **Pod Territory & Attendance Sea Themes**: Customize your sanctuary pod, mount Reef Treasures for heart regeneration convenience, and unlock illustrated **Sanctuary Sea Themes** (Sunset Gold, Sakura Dawn, Moonlit Sea, Aurora Glacier, Abyssal Galaxy) exclusively through cumulative login achievements.
 - **Google Cloud Sync**: Link your Google Account in Settings to back up and restore your collection and depth records across devices.
+
+---
+
+## Official Promo Video (YouTube)
+
+<p align="center">
+  <a href="https://youtu.be/sGa92k5OT9s">
+    <img src="docs/images/deephum_youtube_thumb.jpg" alt="Watch DEEP HUM Official Promo Video on YouTube" width="760" />
+  </a>
+</p>
+
+<p align="center">
+  ▶ <a href="https://youtu.be/sGa92k5OT9s"><strong>Watch Official Promo on YouTube</strong></a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  📺 <a href="https://www.youtube.com/channel/UCebNFGfK01jqyx_ACOleDFQ"><strong>Visit SONAPOD Official YouTube Channel</strong></a>
+</p>
 
 ---
 
@@ -266,6 +285,7 @@ Play full-screen directly from your home screen or desktop without an app store 
 ## Contact
 
 - **Website**: https://www.sonapod-studio.com
+- **YouTube Channel**: https://www.youtube.com/channel/UCebNFGfK01jqyx_ACOleDFQ
 - **Email**: contact@sonapod-studio.com
 
 © 2026 SONAPOD Studio

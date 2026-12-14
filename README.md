@@ -17,7 +17,10 @@
 </p>
 
 <p align="center">
-  <code>Web (PWA)</code> 테스트 서비스 중 · <code>iOS / iPadOS</code> App Store 출시 예정
+  <code>Web (PWA)</code> 테스트 서비스 중 · <code>iOS / iPadOS</code> App Store 출시 예정<br/>
+  <a href="https://youtu.be/sGa92k5OT9s"><strong>▶ 공식 홍보 영상 보기 (YouTube)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/channel/UCebNFGfK01jqyx_ACOleDFQ"><strong>SONAPOD 공식 YouTube 채널 ↗</strong></a>
 </p>
 
 ---
@@ -30,6 +33,22 @@
 - **순수 실력 중심 플레이**: 고래 종류와 관계없이 잠수 성능은 모두 동일하며, 오직 조작과 초음파 공명 타이밍으로 최고 수심에 도전합니다.
 - **무리 영역 & 해역 테마 꾸미기**: 고래 무리 배치, 암초 보물(하트 편의성), 누적 출석 업적으로 해금하는 **다채로운 해역 테마**(노을·벚꽃·달빛·오로라·은하수 등)를 지원합니다.
 - **클라우드 세이브**: 설정에서 Google 계정을 연동하면 기록과 도감이 자동 백업됩니다.
+
+---
+
+## 공식 홍보 영상 (YouTube)
+
+<p align="center">
+  <a href="https://youtu.be/sGa92k5OT9s">
+    <img src="docs/images/deephum_youtube_thumb.jpg" alt="DEEP HUM 공식 홍보 영상 보기 (YouTube)" width="760" />
+  </a>
+</p>
+
+<p align="center">
+  ▶ <a href="https://youtu.be/sGa92k5OT9s"><strong>YouTube에서 공식 홍보 영상 보기</strong></a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  📺 <a href="https://www.youtube.com/channel/UCebNFGfK01jqyx_ACOleDFQ"><strong>SONAPOD 공식 YouTube 채널 바로가기</strong></a>
+</p>
 
 ---
 
@@ -268,6 +287,7 @@ DEEP HUM 공식 안내 페이지를 방문해 주신 탐험가님께 드리는 �
 ## 문의
 
 - **홈페이지**: https://www.sonapod-studio.com
+- **YouTube 공식 채널**: https://www.youtube.com/channel/UCebNFGfK01jqyx_ACOleDFQ
 - **이메일**: contact@sonapod-studio.com
 
 © 2026 SONAPOD Studio
