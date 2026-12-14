@@ -217,25 +217,35 @@ Season rankings are tracked **completely separately from All-Time leaderboards**
 
 <table align="center">
   <tr>
-    <td align="center" width="190">
+    <td align="center" width="210">
       <img src="docs/images/sunrise_humpback.png" alt="Sunrise Humpback Whale" width="150" /><br/>
       <strong>🥇 TOP 5 · Sunrise Humpback</strong><br/>
       <sub>Legendary · Receives All 3</sub>
     </td>
-    <td align="center" width="190">
-      <img src="docs/images/sunrise_humpback_fever.png" alt="Sunrise Humpback Fever Form" width="150" /><br/>
-      <strong>⚡ Fever Awakening Form</strong><br/>
-      <sub>Bespoke Sunrise Spout & Transformation</sub>
-    </td>
-    <td align="center" width="190">
+    <td align="center" width="210">
       <img src="docs/images/red_sheep_porpoise.png" alt="Red Sheep Porpoise" width="150" /><br/>
       <strong>🥈 TOP 30 · Red Sheep Porpoise</strong><br/>
       <sub>Unique · Unique + Rare</sub>
     </td>
-    <td align="center" width="190">
+    <td align="center" width="210">
       <img src="docs/images/beanie_white_sided.png" alt="Pom-Pom Beanie Dolphin" width="150" /><br/>
       <strong>🥉 10 Dives · Pom-Pom Beanie Dolphin</strong><br/>
       <sub>Rare · Instant Claim at 10 Dives</sub>
+    </td>
+  </tr>
+</table>
+
+<table align="center">
+  <tr>
+    <td align="center" width="260">
+      <img src="docs/images/sunrise_humpback_fever_showcase.png" alt="Sunrise Humpback Fever Awakening VFX" width="210" /><br/>
+      <strong>⚡ Sunrise Humpback · Fever Awakening</strong><br/>
+      <sub>Bespoke New Year dawn transformation & radiance</sub>
+    </td>
+    <td align="center" width="260">
+      <img src="docs/images/sunrise_humpback_spout_showcase.png" alt="Sunrise Humpback Unique Sunrise Water Spout" width="210" /><br/>
+      <strong>🌅 Sunrise Humpback · Sunrise Water Spout</strong><br/>
+      <sub>Signature rising-sun crest bloom on surfacing</sub>
     </td>
   </tr>
 </table>
