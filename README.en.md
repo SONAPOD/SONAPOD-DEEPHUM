@@ -237,13 +237,18 @@ Season rankings are tracked **completely separately from All-Time leaderboards**
 
 <table align="center">
   <tr>
-    <td align="center" width="260">
-      <img src="docs/images/red_sheep_porpoise.png" alt="Red Sheep Porpoise" width="165" /><br/>
+    <td align="center" width="215">
+      <img src="docs/images/red_sheep_porpoise.png" alt="Red Sheep Porpoise (Normal)" width="160" /><br/>
       <strong>🥈 TOP 30 · Red Sheep Porpoise</strong><br/>
       <sub>Unique · Year of the Red Sheep (Unique + Rare)</sub>
     </td>
-    <td align="center" width="260">
-      <img src="docs/images/beanie_white_sided.png" alt="Pom-Pom Beanie Dolphin" width="165" /><br/>
+    <td align="center" width="215">
+      <img src="docs/images/red_sheep_porpoise_fever.png" alt="Red Sheep Porpoise (Fever Form)" width="160" /><br/>
+      <strong>🔥 Fever Form (Fiery Red Sheep)</strong><br/>
+      <sub>Fluffy crimson wool & sparkling flame horns!</sub>
+    </td>
+    <td align="center" width="215">
+      <img src="docs/images/beanie_white_sided.png" alt="Pom-Pom Beanie Dolphin" width="160" /><br/>
       <strong>🥉 10 Dives · Pom-Pom Beanie Dolphin</strong><br/>
       <sub>Rare · Instant Claim at 10 Season Dives</sub>
     </td>

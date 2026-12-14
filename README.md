@@ -237,13 +237,18 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="260">
-      <img src="docs/images/red_sheep_porpoise.png" alt="붉은 양 상괭이" width="165" /><br/>
+    <td align="center" width="215">
+      <img src="docs/images/red_sheep_porpoise.png" alt="붉은 양 상괭이 (평소)" width="160" /><br/>
       <strong>🥈 TOP 30 · 붉은 양 상괭이</strong><br/>
       <sub>유니크 · 2027 정미년 (유니크+레어 지급)</sub>
     </td>
-    <td align="center" width="260">
-      <img src="docs/images/beanie_white_sided.png" alt="방울 털모자 낫돌고래" width="165" /><br/>
+    <td align="center" width="215">
+      <img src="docs/images/red_sheep_porpoise_fever.png" alt="붉은 양 상괭이 (피버 변신)" width="160" /><br/>
+      <strong>🔥 피버 변신 (붉은 양)</strong><br/>
+      <sub>양털이 붉게 물들고 뿔에 불꽃 스파크!</sub>
+    </td>
+    <td align="center" width="215">
+      <img src="docs/images/beanie_white_sided.png" alt="방울 털모자 낫돌고래" width="160" /><br/>
       <strong>🥉 다이브 10회 · 방울 털모자 낫돌고래</strong><br/>
       <sub>레어 · 시즌 중 10회 달성 즉시 획득</sub>
     </td>
