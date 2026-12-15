@@ -86,10 +86,10 @@ The rarer the whale, the deeper it hides. Dive, summon, and complete achievement
 
 ---
 
-### 3. Riding Updrafts to the Surface
-<img src="docs/images/guide_3_en.png" alt="Updrafts" width="520" />
+### 3. Riding Upcurrents to the Surface
+<img src="docs/images/guide_3_en.png" alt="Upcurrents" width="520" />
 
-- Catch glowing **Updraft currents** whenever oxygen runs low to glide swiftly back to the surface.
+- Catch glowing **Upcurrents** rich with oxygen from deep-sea microbes whenever oxygen runs low to recover O2 and glide swiftly back to the surface.
 - After breathing at the surface (**100% O2** + sky bubble bonuses), you automatically dive right back down to your previous depth!
 
 ---
