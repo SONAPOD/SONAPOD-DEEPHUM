@@ -81,7 +81,7 @@ The rarer the whale, the deeper it hides. Dive, summon, and complete achievement
 <img src="docs/images/guide_2_en.png" alt="Controls and Oxygen" width="520" />
 
 - **Joystick (Default Right)**: Steer left/right to dodge hazards, **push down to accelerate**, and **pull up to slow down**. *(Switch left/right anytime in Settings or Pause.)*
-- **Sonar Button (2.5s Cooldown)**: Illuminates the dark abyss and resonates with floating kelp bundles and wild whales.
+- **Sonar Button (1.6s Cooldown)**: Quickly illuminates the dark abyss and resonates with floating kelp bundles and wild whales.
 - Reaching `0%` O2 ends your dive. Refill O2 via **Krill (+8%)**, **Wild Whale Cheers (+12%)**, or surfacing for a full **100% O2** refill.
 
 ---
@@ -337,7 +337,7 @@ Play full-screen directly from your home screen or desktop without an app store 
 - **💌 Heart Storage Capacity (Max 10)**: Streamlined friend Heart Storage to **10 gifts max (7-day retention)** with a live `N/10` counter in the dialog header.
 
 - **🏆 New 1,200 & 1,350 Achievement Rewards**: Added Unique **`Lighthouse Keeper Sperm Whale`** (`1,200 pts`, whose lighthouse beams blaze even brighter during Fever) and Legendary Reef Decor **`Golden Celestial Constellation Altar`** (`1,350 pts`, Max Hearts +5 / Regen -70s).
-- **🌊 Smoother Deep-Sea Difficulty Curve, Milestone Callouts & BGM Stability**: Spaced out deep-sea hazards (`Jellyfish 150m+` → `Canyon Walls 450m+` → `Ink Octopus 650m+` → `Giant Squid 1,100m+`) with celebratory depth-milestone callouts and rock-solid Lobby/Dive BGM transitions.
+- **🌊 Smoother Deep-Sea Curve, 5,000m+ Mariana Blackout & 1.6s Sonar**: Spaced out deep-sea hazards (`150m+` → `450m+` → `650m+` → `1,100m+`) with milestone callouts, added **`5,000m` & `7,000m` Mariana Trench achievements** and **progressive 5,000m+ pitch-black abyssal darkness** illuminated by Anglerfish lanterns & Electric Eel flashes, shortened **Sonar cooldown to `1.6s`**, and upgraded Lobby/Dive BGM stability.
 
 👉 **[View Full v1.0.6 Patch Notes](docs/updates/v1.0.6.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
 
