@@ -121,9 +121,9 @@ The rarer the whale, the deeper it hides. Dive, summon, and complete achievement
 ### 7. Deep-Sea Hazards by Depth
 <img src="docs/images/guide_7_en.png" alt="Deep-Sea Hazards" width="520" />
 
-- **Jellyfish (`110m+`)**: Drains `-8%` O2 on contact.
-- **Ink Octopus (`360m+`)**: Drains `-5%` O2 and temporarily clouds your screen with ink.
-- **Giant Squid (`520m+`)**: Grabs you with its tentacles—**tap Sonar or wiggle the joystick 4 times** to break free immediately!
+- **Jellyfish (`150m+`)**: Drains `-8%` O2 on contact.
+- **Ink Octopus (`650m+`)**: Drains `-5%` O2 and temporarily clouds your screen with ink.
+- **Giant Squid (`1,100m+`)**: Grabs you with its tentacles—**tap Sonar or wiggle the joystick 4 times** to break free immediately!
 
 ---
 
@@ -337,6 +337,7 @@ Play full-screen directly from your home screen or desktop without an app store 
 - **💌 Heart Storage Capacity (Max 10)**: Streamlined friend Heart Storage to **10 gifts max (7-day retention)** with a live `N/10` counter in the dialog header.
 
 - **🏆 New 1,200 & 1,350 Achievement Rewards**: Added Unique **`Lighthouse Keeper Sperm Whale`** (`1,200 pts`, whose lighthouse beams blaze even brighter during Fever) and Legendary Reef Decor **`Golden Celestial Constellation Altar`** (`1,350 pts`, Max Hearts +5 / Regen -70s).
+- **🌊 Smoother Deep-Sea Difficulty Curve, Milestone Callouts & BGM Stability**: Spaced out deep-sea hazards (`Jellyfish 150m+` → `Canyon Walls 450m+` → `Ink Octopus 650m+` → `Giant Squid 1,100m+`) with celebratory depth-milestone callouts and rock-solid Lobby/Dive BGM transitions.
 
 👉 **[View Full v1.0.6 Patch Notes](docs/updates/v1.0.6.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
 
