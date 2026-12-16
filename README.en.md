@@ -81,7 +81,7 @@ The rarer the whale, the deeper it hides. Dive, summon, and complete achievement
 <img src="docs/images/guide_2_en.png" alt="Controls and Oxygen" width="520" />
 
 - **Joystick (Default Right)**: Steer left/right to dodge hazards, **push down to accelerate**, and **pull up to slow down**. *(Switch left/right anytime in Settings or Pause.)*
-- **Sonar Button (2.5s Cooldown)**: Illuminates the dark abyss and resonates with coral reefs and wild whales.
+- **Sonar Button (2.5s Cooldown)**: Illuminates the dark abyss and resonates with floating kelp bundles and wild whales.
 - Reaching `0%` O2 ends your dive. Refill O2 via **Krill (+8%)**, **Wild Whale Cheers (+12%)**, or surfacing for a full **100% O2** refill.
 
 ---
@@ -98,7 +98,7 @@ The rarer the whale, the deeper it hides. Dive, summon, and complete achievement
 <img src="docs/images/guide_4_en.png" alt="Sonar and Harmony" width="520" />
 
 - Emit **Sonar pulses** in deep waters to reveal hidden creatures, treasures, and terrain.
-- Tap when the **Golden Harmony Ring** lights up near a coral or wild whale to earn bonus Pearls, O2, and massive Fever charge.
+- Tap when the **Golden Harmony Ring** lights up near a kelp bundle or wild whale to earn bonus Pearls, O2, and massive Fever charge.
 
 ---
 
