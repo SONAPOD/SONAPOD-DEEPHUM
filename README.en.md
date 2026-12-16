@@ -334,7 +334,8 @@ Play full-screen directly from your home screen or desktop without an app store 
 ### Latest Update — [v1.0.7 (2026-12-16)](docs/updates/v1.0.7.en.md)
 - **🌊 Smoother Deep-Sea Difficulty Curve & Milestone Callouts**: Spaced hazards and canyon walls deeper (`Jellyfish 150m+` → `Canyon Walls 450m+` → `Ink Octopus 650m+` → `Giant Squid 1,100m+`) with celebratory depth-milestone callouts.
 - **🔦 5,000m+ Mariana Pitch-Black Trench & New Achievements**: Added progressive pitch-black abyssal darkness past `5,000m`—illuminated by **Anglerfish lanterns** and **Electric Eel lightning flashes**—plus **`5,000m` & `7,000m` Mariana Trench achievements**.
-- **🔊 Faster `1.6s` Sonar Cooldown & Reliable Lobby BGM**: Shortened Sonar cooldown from `2.5s` to `1.6s` and upgraded Lobby/Dive BGM to persistent dual players for seamless playback on return.
+- **🫧 Water-Gazing (`Chill View`) Mode**: Added a distraction-free Sanctuary mode that hides all Lobby UI so you can relax and watch your whale pod swim freely, with a subtle `Back to Home` & sound bar.
+- **🔊 Faster `1.6s` Sonar Cooldown & Audio Stability**: Shortened Sonar cooldown to `1.6s`, upgraded Lobby/Dive BGM to persistent dual players, and fixed multi-run Web SFX dropouts.
 
 👉 **[View Full v1.0.7 Patch Notes](docs/updates/v1.0.7.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
 
