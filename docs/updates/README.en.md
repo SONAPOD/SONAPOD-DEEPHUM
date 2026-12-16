@@ -1,0 +1,19 @@
+# DEEP HUM Patch Notes Archive
+
+> 🇰🇷 [한국어 버전 (Korean)](README.md) · 🇺🇸 **English**
+
+Complete version-by-version release notes for **DEEP HUM**.
+
+| Version | Release Date | Highlights | Patch Notes |
+|---|---|---|---|
+| **v1.0.6** *(Latest)* | 2026-12-16 | Upcurrent Renewal & 60fps Seamless Bio-Oxygen Helix VFX · Activation Swell / Dissipation Shrink & O2 Shield Halo · 1,200/1,350 Achievement Rewards (Lighthouse Sperm & Celestial Altar) · Floating Glowing Kelp Bundles · Heart Storage Cap (10) & Full-Inbox Guard · Deep-Sea Microbe Lore in Guide | [Read v1.0.6 Notes →](v1.0.6.en.md) |
+| **v1.0.5** | 2026-12-14 | 2027 New Year Season Pre-Patch (Jan 1–Feb 10 · Separate Season Ranking & 3 Whales) · Fever Gauge Refill · Hit Vibration & Pause Sound/Vibration Toggles · Ergonomic Controls · 30s Fast Rankings | [Read v1.0.5 Notes →](v1.0.5.en.md) |
+| **v1.0.4** | 2026-12-14 | Christmas Limited Event (~Dec 31) · Instant Sync & Safe Google Linking · Owned-First Codex Sorting · Friend/Ranker Sea Themes · Coding Beluga Renewal | [Read v1.0.4 Notes →](v1.0.4.en.md) |
+| **v1.0.3** | 2026-12-13 | Illustrated Sea Themes (Painted Waves, Volumetric Rays & Seabed, 7d–1y Login) · Unique Spouts · Progressive Loader · Quest Tab Badges · Standard Rarity Colors | [Read v1.0.3 Notes →](v1.0.3.en.md) |
+| **v1.0.2** | 2026-12-13 | New Real-World Whales · Legendary Fever Forms · Attendance Sea Themes · GitHub Perk (`GITHUB`) · Right-Side Joystick Default | [Read v1.0.2 Notes →](v1.0.2.en.md) |
+| **v1.0.1** | 2026-12-10 | Google Account Cloud Backup & Restore · Global TOP 20 Leaderboard · Reef Treasure Heart System | [Read v1.0.1 Notes →](v1.0.1.en.md) |
+| **v1.0.0** | 2026-12-08 | DEEP HUM Web (PWA) Official Launch | [Read v1.0.0 Notes →](v1.0.0.en.md) |
+
+---
+
+[← Back to DEEP HUM Main Guide (English)](../../README.en.md)
