@@ -336,7 +336,7 @@ Play full-screen directly from your home screen or desktop without an app store 
 - **✨ 60fps Seamless VFX & Smooth Lifecycle Transitions**: Upgraded Upcurrents to a single-pass seamless **Bio-Oxygen Helix** mesh for smooth 60fps play on Web & mobile, with **telegraph build-up → activation swell → dissipation shrink & shimmer** plus an **oxygen shield bubble halo** while riding.
 - **💌 Heart Storage Capacity (Max 10)**: Streamlined friend Heart Storage to **10 gifts max (7-day retention)** with a live `N/10` counter in the dialog header.
 
-- **🏆 New 1,200 & 1,350 Achievement Rewards**: Added Unique **`Lighthouse Keeper Sperm Whale`** (`1,200 pts`) and Legendary Reef Decor **`Golden Celestial Constellation Altar`** (`1,350 pts`, Max Hearts +5 / Regen -70s).
+- **🏆 New 1,200 & 1,350 Achievement Rewards**: Added Unique **`Lighthouse Keeper Sperm Whale`** (`1,200 pts`, whose lighthouse beams blaze even brighter during Fever) and Legendary Reef Decor **`Golden Celestial Constellation Altar`** (`1,350 pts`, Max Hearts +5 / Regen -70s).
 
 👉 **[View Full v1.0.6 Patch Notes](docs/updates/v1.0.6.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
 
