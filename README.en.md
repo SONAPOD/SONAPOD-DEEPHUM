@@ -331,13 +331,12 @@ Play full-screen directly from your home screen or desktop without an app store 
 > **Test Service Notice**  
 > **DEEP HUM** is currently running as a **Web (PWA) Test Service**. Some features may be temporarily unavailable or adjusted as we continue preparing for the full release.
 
-### Latest Update — [v1.0.5 (2026-12-14)](docs/updates/v1.0.5.en.md)
-- **🌅 2027 New Year Season Pre-Patch (`Jan 1 – Feb 10`)**: New dedicated **`🗓️ Monthly Season`** tab completely separate from All-Time leaderboards, pre-loading all 3 seasonal whales (**TOP 5 Legendary `Sunrise Humpback` · TOP 30 Unique `Red Sheep Porpoise` · 10 Dives Rare `Pom-Pom Beanie Dolphin`**).
-- **⚡ Active Fever Gauge Extension**: Wild Whale Harmony (`+50%`), Krill, Treasure Chests, Coral Harmony, and Pearls now refill remaining Fever gauge & duration while Fever is active.
-- **📳 Hit Vibration & Ergonomic Controls**: Added tactile hit vibration, **Sound (ON/OFF)** & **Vibration (ON/OFF)** switches in both `Settings` and `Pause`, and raised Joystick/Sonar buttons into the natural smartphone thumb zone.
-- **🏆 30s Fast Rankings & Event Popup**: Reduced leaderboard cache to `30s` with a manual Refresh button, plus a Google Account Link Event startup popup (`Don't show again` supported).
+### Latest Update — [v1.0.6 (2026-12-16)](docs/updates/v1.0.6.en.md)
+- **🌊 Upcurrent Renewal & Bio-Oxygen Helix**: Renamed `Updraft` to **`Upcurrent`** to fit the ocean world and added deep-sea glowing microbe oxygen lore in the Help Guide.
+- **✨ 60fps Seamless VFX & Smooth Lifecycle Transitions**: Upgraded Upcurrents to a single-pass seamless **Bio-Oxygen Helix** mesh for smooth 60fps play on Web & mobile, with **telegraph build-up → activation swell → dissipation shrink & shimmer** plus an **oxygen shield bubble halo** while riding.
+- **💌 Heart Storage Capacity (Max 10)**: Streamlined friend Heart Storage to **10 gifts max (7-day retention)** with a live `N/10` counter in the dialog header.
 
-👉 **[View Full v1.0.5 Patch Notes](docs/updates/v1.0.5.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
+👉 **[View Full v1.0.6 Patch Notes](docs/updates/v1.0.6.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
 
 ---
 
