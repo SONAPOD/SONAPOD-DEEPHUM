@@ -6,7 +6,7 @@ Complete version-by-version release notes for **DEEP HUM**.
 
 | Version | Release Date | Highlights | Patch Notes |
 |---|---|---|---|
-| **v1.0.8** *(Latest)* | 2026-12-16 | Water-Gazing (`Chill View`) Mood BGM Selector (Sunlit Reef · Deep Abyss · Moonlit Piano · Starlight Lullaby · Ocean & Rain · BGM Off / My Music) · Auto-Saved Preference & Seamless Lobby Resume | [Read v1.0.8 Notes →](v1.0.8.en.md) |
+| **v1.0.8** *(Latest)* | 2026-12-16 | Water-Gazing (`Chill View`) Mood BGM Selector (Sunlit Reef · Deep Abyss · Moonlit Piano · Starlight Lullaby · Ocean & Rain · BGM Off / My Music) · Mood-Synced Whale Swim Tempo · Auto-Saved Preference | [Read v1.0.8 Notes →](v1.0.8.en.md) |
 | **v1.0.7** | 2026-12-16 | Water-Gazing (`Chill View`) Mode · Smoother Deep-Sea Curve (`150m+`/`450m+`/`650m+`/`1,100m+`) & Milestone Callouts · 5,000m+ Mariana Pitch-Black Visibility & `5,000m`/`7,000m` Achievements · `1.6s` Sonar · BGM & Web SFX Stability | [Read v1.0.7 Notes →](v1.0.7.en.md) |
 | **v1.0.6** | 2026-12-16 | Upcurrent Renewal & 60fps Seamless Bio-Oxygen Helix VFX · Activation Swell / Dissipation Shrink & O2 Shield Halo · 1,200/1,350 Achievement Rewards (Lighthouse Sperm & Celestial Altar) · Floating Glowing Kelp Bundles · Heart Storage Cap (10) & Full-Inbox Guard · Deep-Sea Microbe Lore in Guide | [Read v1.0.6 Notes →](v1.0.6.en.md) |
 | **v1.0.5** | 2026-12-14 | 2027 New Year Season Pre-Patch (Jan 1–Feb 10 · Separate Season Ranking & 3 Whales) · Fever Gauge Refill · Hit Vibration & Pause Sound/Vibration Toggles · Ergonomic Controls · 30s Fast Rankings | [Read v1.0.5 Notes →](v1.0.5.en.md) |

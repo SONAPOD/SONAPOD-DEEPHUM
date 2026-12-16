@@ -333,6 +333,7 @@ Play full-screen directly from your home screen or desktop without an app store 
 
 ### Latest Update — [v1.0.8 (2026-12-16)](docs/updates/v1.0.8.en.md)
 - **🎵 Mood-Based BGM Selector for Water-Gazing Mode**: Choose your favorite relaxation atmosphere directly from the Chill View bottom bar—**Sunlit Reef (Default), Deep Abyss, Moonlit Piano, Starlight Lullaby, or Ocean & Rain ASMR**.
+- **🐋 Mood-Synced Whale Swim Tempo**: In Water-Gazing Mode, your whale pod and ocean wildlife smoothly slow down to match each track's tempo—from a gentle reef glide to a serene abyssal drift.
 - **🎧 BGM Off (My Music) & Auto-Save**: Mute in-game BGM cleanly to listen to your own playlist (YouTube Music, Spotify, etc.) while watching your whales, with your preferred mood automatically saved across sessions.
 
 👉 **[View Full v1.0.8 Patch Notes](docs/updates/v1.0.8.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
