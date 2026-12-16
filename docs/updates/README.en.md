@@ -6,7 +6,8 @@ Complete version-by-version release notes for **DEEP HUM**.
 
 | Version | Release Date | Highlights | Patch Notes |
 |---|---|---|---|
-| **v1.0.6** *(Latest)* | 2026-12-16 | Upcurrent Renewal & 60fps Seamless Bio-Oxygen Helix VFX · Activation Swell / Dissipation Shrink & O2 Shield Halo · 1,200/1,350 Achievement Rewards (Lighthouse Sperm & Celestial Altar) · Floating Glowing Kelp Bundles · Heart Storage Cap (10) & Full-Inbox Guard · Deep-Sea Microbe Lore in Guide | [Read v1.0.6 Notes →](v1.0.6.en.md) |
+| **v1.0.7** *(Latest)* | 2026-12-16 | Smoother Deep-Sea Hazard/Canyon Curve (`150m+`/`450m+`/`650m+`/`1,100m+`) & Milestone Callouts · 5,000m+ Mariana Pitch-Black Visibility & `5,000m`/`7,000m` Achievements · Faster `1.6s` Sonar Cooldown · Reliable Lobby BGM Resume | [Read v1.0.7 Notes →](v1.0.7.en.md) |
+| **v1.0.6** | 2026-12-16 | Upcurrent Renewal & 60fps Seamless Bio-Oxygen Helix VFX · Activation Swell / Dissipation Shrink & O2 Shield Halo · 1,200/1,350 Achievement Rewards (Lighthouse Sperm & Celestial Altar) · Floating Glowing Kelp Bundles · Heart Storage Cap (10) & Full-Inbox Guard · Deep-Sea Microbe Lore in Guide | [Read v1.0.6 Notes →](v1.0.6.en.md) |
 | **v1.0.5** | 2026-12-14 | 2027 New Year Season Pre-Patch (Jan 1–Feb 10 · Separate Season Ranking & 3 Whales) · Fever Gauge Refill · Hit Vibration & Pause Sound/Vibration Toggles · Ergonomic Controls · 30s Fast Rankings | [Read v1.0.5 Notes →](v1.0.5.en.md) |
 | **v1.0.4** | 2026-12-14 | Christmas Limited Event (~Dec 31) · Instant Sync & Safe Google Linking · Owned-First Codex Sorting · Friend/Ranker Sea Themes · Coding Beluga Renewal | [Read v1.0.4 Notes →](v1.0.4.en.md) |
 | **v1.0.3** | 2026-12-13 | Illustrated Sea Themes (Painted Waves, Volumetric Rays & Seabed, 7d–1y Login) · Unique Spouts · Progressive Loader · Quest Tab Badges · Standard Rarity Colors | [Read v1.0.3 Notes →](v1.0.3.en.md) |

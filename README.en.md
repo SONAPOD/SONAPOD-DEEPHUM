@@ -331,15 +331,12 @@ Play full-screen directly from your home screen or desktop without an app store 
 > **Test Service Notice**  
 > **DEEP HUM** is currently running as a **Web (PWA) Test Service**. Some features may be temporarily unavailable or adjusted as we continue preparing for the full release.
 
-### Latest Update — [v1.0.6 (2026-12-16)](docs/updates/v1.0.6.en.md)
-- **🌊 Upcurrent Renewal & Bio-Oxygen Helix**: Renamed `Updraft` to **`Upcurrent`** to fit the ocean world and added deep-sea glowing microbe oxygen lore in the Help Guide.
-- **✨ 60fps Seamless VFX & Smooth Lifecycle Transitions**: Upgraded Upcurrents to a single-pass seamless **Bio-Oxygen Helix** mesh for smooth 60fps play on Web & mobile, with **telegraph build-up → activation swell → dissipation shrink & shimmer** plus an **oxygen shield bubble halo** while riding.
-- **💌 Heart Storage Capacity (Max 10)**: Streamlined friend Heart Storage to **10 gifts max (7-day retention)** with a live `N/10` counter in the dialog header.
+### Latest Update — [v1.0.7 (2026-12-16)](docs/updates/v1.0.7.en.md)
+- **🌊 Smoother Deep-Sea Difficulty Curve & Milestone Callouts**: Spaced hazards and canyon walls deeper (`Jellyfish 150m+` → `Canyon Walls 450m+` → `Ink Octopus 650m+` → `Giant Squid 1,100m+`) with celebratory depth-milestone callouts.
+- **🔦 5,000m+ Mariana Pitch-Black Trench & New Achievements**: Added progressive pitch-black abyssal darkness past `5,000m`—illuminated by **Anglerfish lanterns** and **Electric Eel lightning flashes**—plus **`5,000m` & `7,000m` Mariana Trench achievements**.
+- **🔊 Faster `1.6s` Sonar Cooldown & Reliable Lobby BGM**: Shortened Sonar cooldown from `2.5s` to `1.6s` and upgraded Lobby/Dive BGM to persistent dual players for seamless playback on return.
 
-- **🏆 New 1,200 & 1,350 Achievement Rewards**: Added Unique **`Lighthouse Keeper Sperm Whale`** (`1,200 pts`, whose lighthouse beams blaze even brighter during Fever) and Legendary Reef Decor **`Golden Celestial Constellation Altar`** (`1,350 pts`, Max Hearts +5 / Regen -70s).
-- **🌊 Smoother Deep-Sea Curve, 5,000m+ Mariana Blackout & 1.6s Sonar**: Spaced out deep-sea hazards (`150m+` → `450m+` → `650m+` → `1,100m+`) with milestone callouts, added **`5,000m` & `7,000m` Mariana Trench achievements** and **progressive 5,000m+ pitch-black abyssal darkness** illuminated by Anglerfish lanterns & Electric Eel flashes, shortened **Sonar cooldown to `1.6s`**, and upgraded Lobby/Dive BGM stability.
-
-👉 **[View Full v1.0.6 Patch Notes](docs/updates/v1.0.6.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
+👉 **[View Full v1.0.7 Patch Notes](docs/updates/v1.0.7.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
 
 ---
 
