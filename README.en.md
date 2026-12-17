@@ -331,12 +331,12 @@ Play full-screen directly from your home screen or desktop without an app store 
 > **Test Service Notice**  
 > **DEEP HUM** is currently running as a **Web (PWA) Test Service**. Some features may be temporarily unavailable or adjusted as we continue preparing for the full release.
 
-### Latest Update — [v1.0.9 (2026-12-17)](docs/updates/v1.0.9.en.md)
-- **🏆 Giant Squid & Combo Achievements + Reward Whales**: Added 3 new achievement progressions—Giant Squid Battles (`100/500/2,000`), Cumulative Combos (`500/1,500/5,000`), and Max Combo (`30/60/150`)—each unlocking exclusive reward whales!
-- **🔥 Persistent Best Combo Records**: Your Best Combo is now saved locally & to the cloud and displayed in Dive Results (`NEW!` badge), Profile, and Leaderboard KPIs.
-- **🎨 Redesigned `DIVE` + `CHILL` Dual CTA Bar**: Paired a wide illustrated `DIVE` button with a compact `CHILL` button right above the dock so the ocean view stays wide open.
+### Latest Update — [v1.0.10 (2026-12-17)](docs/updates/v1.0.10.en.md)
+- **💎 Achievement Rewards Extended to 2,500 Pts & Legendary `Diamond Narwhal`**: Added 5 new milestone tiers (`1,700–2,500 pts`) featuring 7 Summon Tickets, Diamond Prism Spout, Diamond Crystal Harmony, **Diamond Crown Crystal Altar**, and the Legendary **Diamond Narwhal**!
+- **❤️ Faster Heart Regen & Reef Decor Rebalance**: Shortened base Heart regen to **`3 minutes`** (`3` base hearts, `1m` floor) and rebalanced all Reef Decor bonuses to match.
+- **🎨 Whale Renewals, Privacy Policy & Mobile Polish**: Refreshed `False Killer Whale` and `Groovy Orca`, added an in-app bilingual Privacy Policy & self-service `DELETE MY DATA` reset, and resolved narrow-mobile layout overflows.
 
-👉 **[View Full v1.0.9 Patch Notes](docs/updates/v1.0.9.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
+👉 **[View Full v1.0.10 Patch Notes](docs/updates/v1.0.10.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
 
 ---
 
