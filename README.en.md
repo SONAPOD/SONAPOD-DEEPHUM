@@ -332,7 +332,7 @@ Play full-screen directly from your home screen or desktop without an app store 
 > **DEEP HUM** is currently running as a **Web (PWA) Test Service**. Some features may be temporarily unavailable or adjusted as we continue preparing for the full release.
 
 ### Latest Update — [v1.0.10 (2026-12-17)](docs/updates/v1.0.10.en.md)
-- **💎 Achievement Rewards Extended to 2,500 Pts & Legendary `Diamond Narwhal`**: Added 5 new milestone tiers (`1,700–2,500 pts`) featuring 7 Summon Tickets, Diamond Prism Spout, Diamond Crystal Harmony, **Diamond Crown Crystal Altar**, and the Legendary **Diamond Narwhal**!
+- **💎 Achievement Rewards Extended to 2,500 Pts & 2 New Legendary Whales**: Added 5 new milestone tiers (`1,700–2,500 pts`) culminating in the Legendary **Diamond Narwhal** & **Diamond Crown Crystal Altar**, plus the 60-whale collection milestone unlocking the Legendary **Aircraft Carrier Blue Whale**!
 - **❤️ Faster Heart Regen & Reef Decor Rebalance**: Shortened base Heart regen to **`3 minutes`** (`3` base hearts, `1m` floor) and rebalanced all Reef Decor bonuses to match.
 - **🎨 Whale Renewals, Privacy Policy & Mobile Polish**: Refreshed `False Killer Whale` and `Groovy Orca`, added an in-app bilingual Privacy Policy & self-service `DELETE MY DATA` reset, and resolved narrow-mobile layout overflows.
 
