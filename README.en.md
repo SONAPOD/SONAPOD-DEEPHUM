@@ -331,12 +331,11 @@ Play full-screen directly from your home screen or desktop without an app store 
 > **Test Service Notice**  
 > **DEEP HUM** is currently running as a **Web (PWA) Test Service**. Some features may be temporarily unavailable or adjusted as we continue preparing for the full release.
 
-### Latest Update — [v1.0.10 (2026-12-17)](docs/updates/v1.0.10.en.md)
-- **💎 Achievement Rewards Extended to 2,500 Pts & 2 New Legendary Whales**: Added 5 new milestone tiers (`1,700–2,500 pts`) culminating in the Legendary **Diamond Narwhal** & **Diamond Crown Crystal Altar**, plus the 60-whale collection milestone unlocking the Legendary **Aircraft Carrier Blue Whale**!
-- **❤️ Faster Heart Regen & Reef Decor Rebalance**: Shortened base Heart regen to **`3 minutes`** (`3` base hearts, `1m` floor) and rebalanced all Reef Decor bonuses to match.
-- **🎨 Whale Renewals, Privacy Policy & Mobile Polish**: Refreshed `False Killer Whale` and `Groovy Orca`, added an in-app bilingual Privacy Policy & self-service `DELETE MY DATA` reset, and resolved narrow-mobile layout overflows.
+### Latest Update — [v1.0.11 (2026-12-18)](docs/updates/v1.0.11.en.md)
+- **🏆 8 New Upper-Tier Achievements & 2 New Legendary Whales**: Added Cumulative Resonance (`300/500/1,000` → Legendary **Siren Beluga**), Distinct Whale Encounters (`20/30/50` → Legendary **Ocean Naturalist Southern Right Whale**), and Legendary Collection (`5/10`) milestones, plus an expanded wild encounter pool.
+- **⚖️ Achievement & Rarity Rebalancing**: Rebalanced Cumulative Combo milestones to `1,000 / 3,000 / 10,000` (preserving previously claimed records) and adjusted **Singing Beluga** to `Rare`.
 
-👉 **[View Full v1.0.10 Patch Notes](docs/updates/v1.0.10.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
+👉 **[View Full v1.0.11 Patch Notes](docs/updates/v1.0.11.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
 
 ---
 
