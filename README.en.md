@@ -333,7 +333,7 @@ Play full-screen directly from your home screen or desktop without an app store 
 
 ### Latest Update — [v1.0.11 (2026-12-18)](docs/updates/v1.0.11.en.md)
 - **🏆 8 New Upper-Tier Achievements & 2 New Legendary Whales**: Added Cumulative Resonance (`300/500/1,000` → Legendary **Siren Beluga**), Distinct Whale Encounters (`20/30/50` → Legendary **Ocean Naturalist Southern Right Whale**), and Legendary Collection (`5/10`) milestones, plus an expanded wild encounter pool.
-- **⚖️ `3,000-Pt` Track & Rebalancing**: Moved **Diamond Narwhal** to **`3,000 pts`** with new `2,500` (2,000 Pearls & 5 Tickets) and `2,750` (10 Tickets) rewards, rebalanced Cumulative Combo milestones (`1,000/3,000/10,000`), and adjusted **Singing Beluga** to `Rare`.
+- **⚖️ `3,000-Pt` Track & Rebalancing**: Moved **Diamond Narwhal** to **`3,000 pts`** with new `2,500` (2,000 Pearls & 5 Tickets) and `2,750` (10 Tickets) rewards, rebalanced Cumulative Combo (`1,000/3,000/10,000`) & Giant Squid (`100/1,000/3,000`) milestones, and adjusted **Singing Beluga** to `Rare`.
 
 👉 **[View Full v1.0.11 Patch Notes](docs/updates/v1.0.11.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
 
