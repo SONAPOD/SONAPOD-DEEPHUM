@@ -332,6 +332,7 @@ Play full-screen directly from your home screen or desktop without an app store 
 > **DEEP HUM** is currently running as a **Web (PWA) Test Service**. Some features may be temporarily unavailable or adjusted as we continue preparing for the full release.
 
 ### Latest Update — [v1.0.11 (2026-12-18)](docs/updates/v1.0.11.en.md)
+- **🌊 Hadal Depth Rewards & Cuvier's Beaked Whale Expansion**: Added the Legendary **Deep-Sea Submersible Beaked Whale** (`5,000m`), the **Mariana Abyssal Trench Sea Theme** + Legendary **Translucent Crystal Constellation Beaked Whale** (`7,000m`), and new `Deep-Sea Archaeologist` & `Pro Diver` Beaked Whales to the summon pool.
 - **🏆 8 New Upper-Tier Achievements & 2 New Legendary Whales**: Added Cumulative Resonance (`300/500/1,000` → Legendary **Siren Beluga**), Distinct Whale Encounters (`20/30/50` → Legendary **Ocean Naturalist Southern Right Whale**), and Legendary Collection (`5/10`) milestones, plus an expanded wild encounter pool.
 - **⚖️ `3,000-Pt` Track & Rebalancing**: Moved **Diamond Narwhal** to **`3,000 pts`** with new `2,500` (2,000 Pearls & 5 Tickets) and `2,750` (10 Tickets) rewards, rebalanced Cumulative Combo (`1,000/3,000/10,000`) & Giant Squid (`100/1,000/3,000`) milestones, and adjusted **Singing Beluga** to `Rare`.
 
