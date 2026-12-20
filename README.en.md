@@ -331,12 +331,12 @@ Play full-screen directly from your home screen or desktop without an app store 
 > **Test Service Notice**  
 > **DEEP HUM** is currently running as a **Web (PWA) Test Service**. Some features may be temporarily unavailable or adjusted as we continue preparing for the full release.
 
-### Latest Update — [v1.0.12 (2026-12-20)](docs/updates/v1.0.12.en.md)
-- **🌊 Deep-Sea Resonance Summon Overhaul**: Replaced the clamshell capsule with the **Deep-Sea Resonance Orb** and an **Ultrasonic Companion-Gathering** summon animation (your equipped lead whale calls out with sonar arcs → answering echo waves & glowing companion/treasure silhouettes swim in to gather), with clear arrival copy for Whales vs. Reef Decors & Ocean Effects.
+### Latest Update — [v1.1.0 (2026-12-20)](docs/updates/v1.1.0.en.md)
+- **🌊 Deep-Sea Resonance Summon Overhaul**: Replaced the clamshell capsule with the **Deep-Sea Resonance Orb** and an **Ultrasonic Companion-Gathering & Treasure-Detection** summon animation (whales swim in answering your lead whale's sonar call, while Reef Decors & Ocean Effects are discovered by sonar ping).
 - **🏆 4 New Endgame Achievements & 4 New Legendary Whales**: Added **70 Distinct Encounters** (Legendary **Ocean Library Gray Whale**), **90 Whales Collected** (Legendary **Ark of the Ocean Bowhead Whale**), **100 Distinct Encounters** (Legendary **Sea of Information False Killer Whale**), and **120 Whales Collected** (Legendary **Interstellar Flagship Fin Whale**).
-- **🪸 UI Terminology Polish**: Unified `Reef` labels across the UI to **Reef Decor (`암초 장식`)** for clarity.
+- **🎨 Ocean-Relic Dock Icons & UI Polish**: Redesigned the **Codex, Quests & Ranking** lobby dock icons in a unified gilded ocean-pearl relic style and unified `Reef` labels to **Reef Decor (`암초 장식`)**.
 
-👉 **[View Full v1.0.12 Patch Notes](docs/updates/v1.0.12.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
+👉 **[View Full v1.1.0 Patch Notes](docs/updates/v1.1.0.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
 
 ---
 
