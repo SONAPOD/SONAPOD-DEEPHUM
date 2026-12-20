@@ -331,12 +331,12 @@ Play full-screen directly from your home screen or desktop without an app store 
 > **Test Service Notice**  
 > **DEEP HUM** is currently running as a **Web (PWA) Test Service**. Some features may be temporarily unavailable or adjusted as we continue preparing for the full release.
 
-### Latest Update — [v1.0.11 (2026-12-18)](docs/updates/v1.0.11.en.md)
-- **🌊 Hadal Depth Rewards & Major Summon Pool Expansion**: Added the Legendary **Deep-Sea Submersible Beaked Whale** (`5,000m`), the **Mariana Abyssal Trench Sea Theme** + Legendary **Translucent Crystal Constellation Beaked Whale** (`7,000m`), plus new Beaked Whale variants and a major wave of new real-world & themed whales (`Vaquita`, `Hourglass Dolphin`, `Risso's Dolphin`, `Strap-toothed Whale`, `Pygmy Sperm Whale`, `Spotted/Common/Hector's/Striped/Spinner Dolphins`, `Dall's Porpoise`, and more).
-- **🏆 8 New Upper-Tier Achievements & 2 New Legendary Whales**: Added Cumulative Resonance (`300/500/1,000` → Legendary **Siren Beluga**), Distinct Whale Encounters (`20/30/50` → Legendary **Ocean Naturalist Southern Right Whale**), and Legendary Collection (`5/10`) milestones, plus an expanded wild encounter pool.
-- **⚖️ `3,000-Pt` Track, Heart (`6 / 10m / 5m Floor`) & Fever Rebalancing**: Moved **Diamond Crown Crystal Altar** to **`2,500 pts`** and **Diamond Narwhal** to **`3,000 pts`** with new `2,300` and `2,750` rewards, rebalanced base Max Hearts (`6`), Heart regeneration (`10m` base / `5m` floor) & all-tier Reef Treasures, Cumulative Combo (`1,000/3,000/10,000`), Giant Squid (`100/1,000/3,000`), and **Singing Beluga** (`Rare`), and updated non-Legendary Fever visuals while fixing rarity-based difficulty discrepancies.
+### Latest Update — [v1.0.12 (2026-12-20)](docs/updates/v1.0.12.en.md)
+- **🌊 Deep-Sea Resonance Summon Overhaul**: Replaced the clamshell capsule with a glowing **Deep-Sea Resonance Orb** emitting concentric sonar waves during pulls, with distinct resonance arrival copy for Whales vs. Reef Decors and Ocean Effects.
+- **🏆 4 New Endgame Achievements & 4 New Legendary Whales**: Added **70 Distinct Encounters** (Legendary **Ocean Library Gray Whale**), **90 Whales Collected** (Legendary **Ark of the Ocean Bowhead Whale**), **100 Distinct Encounters** (Legendary **Sea of Information False Killer Whale**), and **120 Whales Collected** (Legendary **Interstellar Flagship Fin Whale**).
+- **🪸 UI Terminology Polish**: Unified `Reef` labels across the UI to **Reef Decor (`암초 장식`)** for clarity.
 
-👉 **[View Full v1.0.11 Patch Notes](docs/updates/v1.0.11.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
+👉 **[View Full v1.0.12 Patch Notes](docs/updates/v1.0.12.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
 
 ---
 
