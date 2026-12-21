@@ -331,12 +331,13 @@ Play full-screen directly from your home screen or desktop without an app store 
 > **Test Service Notice**  
 > **DEEP HUM** is currently running as a **Web (PWA) Test Service**. Some features may be temporarily unavailable or adjusted as we continue preparing for the full release.
 
-### Latest Update — [v1.1.0 (2026-12-20)](docs/updates/v1.1.0.en.md)
-- **🌊 Deep-Sea Resonance Summon Overhaul**: Replaced the clamshell capsule with the **Deep-Sea Resonance Orb** and an **Ultrasonic Companion-Gathering & Treasure-Detection** summon animation (whales swim in answering your lead whale's sonar call, while Reef Decors & Ocean Effects are discovered by sonar ping).
-- **🏆 4 New Endgame Achievements & 4 New Legendary Whales**: Added **70 Distinct Encounters** (Legendary **Ocean Library Gray Whale**), **90 Whales Collected** (Legendary **Ark of the Ocean Bowhead Whale**), **100 Distinct Encounters** (Legendary **Sea of Information False Killer Whale**), and **120 Whales Collected** (Legendary **Interstellar Flagship Fin Whale**).
-- **🎨 Ocean-Relic Dock Icons & UI Polish**: Redesigned the **Codex, Quests & Ranking** lobby dock icons in a unified gilded ocean-pearl relic style and unified `Reef` labels to **Reef Decor (`암초 장식`)**.
+### Latest Update — [v1.1.1 (2026-12-21)](docs/updates/v1.1.1.en.md)
+- **🎨 Complete "Deep-Sea Pearl Glass" UI Overhaul**: Unified every modal, Codex, Profile, Ranking, and Settings screen under our deep-ocean glass theme with luminous pearl-white artwork showcases, a slim 2-row frosted lobby HUD, and aligned 3-column Reef Decor & Effects grids.
+- **📖 Warm Whale Codex Stories & Progressive Unlock**: Added tailored habitat, personality, and relatable two-paragraph ocean stories for every whale, witty sighting rumors for undiscovered whales, and spoiler-free teasers while collecting Memory Shards.
+- **🫧 High-Contrast Summon Results & Pearl-Aqua Refund Theme**: Boosted readability across all Summon result screens and styled duplicate pearl refunds in a dedicated **Pearl-Aqua (`🫧`)** theme clearly distinct from Legendary gold.
+- **✨ Upgraded Friend Tank Viewer, Audio Mixing & Recovery**: Elevated friend sanctuary views to full lobby visual quality, added background-music-friendly audio mixing, and hardened canvas recovery after minimizing or long background idle.
 
-👉 **[View Full v1.1.0 Patch Notes](docs/updates/v1.1.0.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
+👉 **[View Full v1.1.1 Patch Notes](docs/updates/v1.1.1.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
 
 ---
 
