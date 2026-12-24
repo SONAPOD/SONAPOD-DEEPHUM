@@ -330,7 +330,7 @@ Play full-screen directly from your home screen or desktop without an app store 
 > [!NOTE]
 > **Test Service & Pre-Launch Pioneer Whale Perk Notice**  
 > **DEEP HUM** is currently running as a **Web (PWA) Test Service**. Some features may be temporarily unavailable or adjusted as we continue preparing for the full release.  
-> 🧭 **Pre-Launch Early Tester Perk**: All explorers who **link their Google Account** and play during the pre-launch Test Service period will automatically receive the exclusive Legendary **Pioneer Minke Whale** upon official launch!
+> 🧭 **Pre-Launch Early Tester Perk**: Explorers who **link their Google Account and reach 1,200m depth** during the pre-launch Test Service period instantly unlock the exclusive Legendary **Pioneer Minke Whale**!
 
 ### Latest Update — [v1.1.1 (2026-12-21)](docs/updates/v1.1.1.en.md)
 - **🎨 Complete "Deep-Sea Pearl Glass" UI Overhaul**: Unified every modal, Codex, Profile, Ranking, and Settings screen under our deep-ocean glass theme with luminous pearl-white artwork showcases, a slim 2-row frosted lobby HUD, and aligned 3-column Reef Decor & Effects grids.
