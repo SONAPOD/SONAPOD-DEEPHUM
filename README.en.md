@@ -362,12 +362,12 @@ Play full-screen directly from your home screen or desktop without an app store 
 > **DEEP HUM** is currently running as a **Web (PWA) Test Service**. Some features may be temporarily unavailable or adjusted as we continue preparing for the full release.  
 > 🧭 **Pre-Launch Early Tester Perk**: Explorers who **link their Google Account and reach 1,200m depth before official launch** instantly unlock the exclusive Legendary **Pioneer Minke Whale**! *(Official launch date will be announced 2 weeks in advance.)*
 
-### Latest Update — [v1.2.0 (2026-12-26)](docs/updates/v1.2.0.en.md)
-- **🏆 Six New Achievement Evolution Lines**: Added Demon Summoner, Heart-Sharing Angel, Water-Gazing Meditation Master, Flame Fever Hero, Energy Fever Archmage, and Reef Decor Collector achievement lines with exclusive progressive reward whales.
-- **🌌 5,000-Point Prestige Track**: Unlocked the new **`4,000-pt` Crystal Pearl Palace Sea Theme** and **`5,000-pt` Black Opal False Killer Whale**.
-- **🐬 New Natural Dolphins & Tiered Fever Visuals**: Welcomed Spectacled Porpoise, Atlantic White-Sided Dolphin, and Ganges River Dolphin alongside distinct Common, Rare, and Unique Dive Fever visual rings.
+### Latest Update — [v1.2.1 (2026-12-26)](docs/updates/v1.2.1.en.md)
+- **👑 7,000-Point Imperial Ruby Track**: Unlocked **`6,000-pt` Golden Atlantis Temple Sea**, **`6,500-pt` Imperial Ruby Emperor Altar**, and **`7,000-pt` Imperial Ruby Bowhead Whale** alongside bespoke spouts and songs.
+- **🌌 10,000-Point Star Sapphire Track**: Added **`8,500-pt` Celestial Observatory Sea**, **`9,000-pt` Star Sapphire Celestial Throne Altar**, and **`10,000-pt` Star Sapphire Humpback Whale**.
+- **💎 Achievement Pearl Economy Rebalance**: Adjusted Pearl payouts across achievements and point milestones for healthier long-term progression.
 
-👉 **[View Full v1.2.0 Patch Notes](docs/updates/v1.2.0.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
+👉 **[View Full v1.2.1 Patch Notes](docs/updates/v1.2.1.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
 
 ---
 
