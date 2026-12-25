@@ -212,9 +212,9 @@ Link your **Google Account** and log in on or before **December 31, 2026** to au
 
 ---
 
-## 🌅 2027 New Year Season Preview (Jan 1 – Feb 10)
+## 🌅 2027 New Year Season Preview (Jan 1 – Feb 16)
 
-Welcome the **Year of the Red Sheep & First Sunrise** in DEEP HUM's **2027 New Year Season (`Jan 1 – Feb 10, 2027`)**!  
+Welcome the **Year of the Red Sheep & First Sunrise** in DEEP HUM's **2027 New Year Season (`Jan 1 – Feb 16, 2027`)**!  
 Season rankings are tracked **completely separately from All-Time leaderboards**, so every explorer starts fresh from `0m` on New Year's Day.
 
 <table align="center">
@@ -260,7 +260,7 @@ Season rankings are tracked **completely separately from All-Time leaderboards**
 - **🥇 TOP 5 (Ranks 1–5)**: Legendary **Sunrise Humpback Whale** + Unique **Red Sheep Porpoise** + Rare **Pom-Pom Beanie Dolphin** *(all 3!)*
 - **🥈 TOP 30 (Ranks 6–30)**: Unique **Red Sheep Porpoise** + Rare **Pom-Pom Beanie Dolphin**
 - **🥉 10 Season Dives**: Rare **Pom-Pom Beanie Dolphin** *(claim immediately in the Season Ranking tab upon reaching 10 dives!)*
-- *(Season whales are exclusive milestone rewards—never in Gacha—and final rank rewards are settled automatically upon logging in after Feb 10.)*
+- *(Season whales are exclusive milestone rewards—never in Gacha—and final rank rewards are settled automatically upon logging in after Feb 16.)*
 
 ---
 
@@ -332,13 +332,12 @@ Play full-screen directly from your home screen or desktop without an app store 
 > **DEEP HUM** is currently running as a **Web (PWA) Test Service**. Some features may be temporarily unavailable or adjusted as we continue preparing for the full release.  
 > 🧭 **Pre-Launch Early Tester Perk**: Explorers who **link their Google Account and reach 1,200m depth before official launch** instantly unlock the exclusive Legendary **Pioneer Minke Whale**! *(Official launch date will be announced 2 weeks in advance.)*
 
-### Latest Update — [v1.1.1 (2026-12-21)](docs/updates/v1.1.1.en.md)
-- **🎨 Complete "Deep-Sea Pearl Glass" UI Overhaul**: Unified every modal, Codex, Profile, Ranking, and Settings screen under our deep-ocean glass theme with luminous pearl-white artwork showcases, a slim 2-row frosted lobby HUD, and aligned 3-column Reef Decor & Effects grids.
-- **📖 Warm Whale Codex Stories & Progressive Unlock**: Added tailored habitat, personality, and relatable two-paragraph ocean stories for every whale, witty sighting rumors for undiscovered whales, and spoiler-free teasers while collecting Memory Shards.
-- **🫧 High-Contrast Summon Results & Pearl-Aqua Refund Theme**: Boosted readability across all Summon result screens and styled duplicate pearl refunds in a dedicated **Pearl-Aqua (`🫧`)** theme clearly distinct from Legendary gold.
-- **✨ Upgraded Friend Tank Viewer, Audio Mixing & Recovery**: Elevated friend sanctuary views to full lobby visual quality, added background-music-friendly audio mixing, and hardened canvas recovery after minimizing or long background idle.
+### Latest Update — [v1.1.2 (2026-12-25)](docs/updates/v1.1.2.en.md)
+- **🐋 All 6 Sperm Whales Art Renewal**: Renewed Starlight, Brawler, Squid Hunter, Kraken Conqueror, Lighthouse Keeper, and Detective Sperm Whales with authentic boxy toothed-whale silhouettes, smooth bellies, and unified DEEP HUM chibi SD style.
+- **🩷 Pink Dolphin Renewal**: Refreshed Pink Dolphin (`분홍돌고래`) with crisp unified DEEP HUM SD dolphin proportions and bold linework.
+- **🌅 2027 New Year Season Extended (`Jan 1 – Feb 16`)**: Extended Season 1 past the Lunar New Year holiday through **February 16, 2027**.
 
-👉 **[View Full v1.1.1 Patch Notes](docs/updates/v1.1.1.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
+👉 **[View Full v1.1.2 Patch Notes](docs/updates/v1.1.2.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
 
 ---
 
