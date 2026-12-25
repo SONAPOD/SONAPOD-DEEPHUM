@@ -332,12 +332,12 @@ Play full-screen directly from your home screen or desktop without an app store 
 > **DEEP HUM** is currently running as a **Web (PWA) Test Service**. Some features may be temporarily unavailable or adjusted as we continue preparing for the full release.  
 > 🧭 **Pre-Launch Early Tester Perk**: Explorers who **link their Google Account and reach 1,200m depth before official launch** instantly unlock the exclusive Legendary **Pioneer Minke Whale**! *(Official launch date will be announced 2 weeks in advance.)*
 
-### Latest Update — [v1.1.2 (2026-12-25)](docs/updates/v1.1.2.en.md)
-- **🐋 All 6 Sperm Whales Art Renewal**: Renewed Starlight, Brawler, Squid Hunter, Kraken Conqueror, Lighthouse Keeper, and Detective Sperm Whales with authentic boxy toothed-whale silhouettes, smooth bellies, and unified DEEP HUM chibi SD style.
-- **🩷 Pink Dolphin Renewal**: Refreshed Pink Dolphin (`분홍돌고래`) with crisp unified DEEP HUM SD dolphin proportions and bold linework.
-- **🌅 2027 New Year Season Extended (`Jan 1 – Feb 16`)**: Extended Season 1 past the Lunar New Year holiday through **February 16, 2027**.
+### Latest Update — [v1.2.0 (2026-12-26)](docs/updates/v1.2.0.en.md)
+- **🏆 Six New Achievement Evolution Lines**: Added Demon Summoner, Heart-Sharing Angel, Water-Gazing Meditation Master, Flame Fever Hero, Energy Fever Archmage, and Reef Decor Collector achievement lines with exclusive progressive reward whales.
+- **🌌 5,000-Point Prestige Track**: Unlocked the new **`4,000-pt` Crystal Pearl Palace Sea Theme** and **`5,000-pt` Black Opal False Killer Whale**.
+- **🐬 New Natural Dolphins & Tiered Fever Visuals**: Welcomed Spectacled Porpoise, Atlantic White-Sided Dolphin, and Ganges River Dolphin alongside distinct Common, Rare, and Unique Dive Fever visual rings.
 
-👉 **[View Full v1.1.2 Patch Notes](docs/updates/v1.1.2.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
+👉 **[View Full v1.2.0 Patch Notes](docs/updates/v1.2.0.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
 
 ---
 
