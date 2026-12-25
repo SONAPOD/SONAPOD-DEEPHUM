@@ -23,9 +23,10 @@
   <a href="https://www.youtube.com/channel/UCebNFGfK01jqyx_ACOleDFQ"><strong>SONAPOD Official YouTube Channel ↗</strong></a>
 </p>
 
-> **🧭 Pre-Launch Early Tester Exclusive — "Pioneer Minke Whale" Reward**  
-> All explorers who **link their Google Account** in Settings and **reach 1,200m depth before the official launch** will **immediately receive** the exclusive Legendary **Pioneer Minke Whale**!  
-> *(The official launch date will be announced 2 weeks in advance.)*
+> [!IMPORTANT]
+> **🧭 Beta Test (Pre-Launch) Exclusive — "Pioneer Minke Whale" Reward**  
+> All explorers who **link their Google Account** (`Settings → Google Account Link`) and **reach 1,200m depth before the official launch** will **immediately receive** the exclusive Legendary **Pioneer Minke Whale**!  
+> *(The official launch date will be announced 2 weeks in advance · [See reward preview ↓](#beta-test-pre-launch-exclusive-whale))*
 
 ---
 
@@ -110,7 +111,7 @@ The rarer the whale, the deeper it hides. Dive, summon, and complete achievement
 <img src="docs/images/guide_5_en.png" alt="Chomper Fever" width="520" />
 
 - Each whale harmony grants **+50% Fever**—just **2 harmonies** trigger Fever immediately!
-- During Fever, plow safely right through hazards for bonus Pearls while **all 12 Legendary Whales** transform into their unique **Fever Awakening forms**.
+- During Fever, plow safely right through hazards for bonus Pearls while **Legendary Whales** transform into their unique **Fever Awakening forms**.
 
 ---
 
@@ -265,6 +266,31 @@ Season rankings are tracked **completely separately from All-Time leaderboards**
 - **🥈 TOP 30 (Ranks 6–30)**: Unique **Red Sheep Porpoise** + Rare **Pom-Pom Beanie Dolphin**
 - **🥉 10 Season Dives**: Rare **Pom-Pom Beanie Dolphin** *(claim immediately in the Season Ranking tab upon reaching 10 dives!)*
 - *(Season whales are exclusive milestone rewards—never in Gacha—and final rank rewards are settled automatically upon logging in after Feb 16.)*
+
+---
+
+## Beta Test (Pre-Launch) Exclusive Whale
+
+<table align="center">
+  <tr>
+    <td align="center" width="240">
+      <img src="docs/images/pioneer_minke.png" alt="Pioneer Minke Whale - Normal Mode" width="185" /><br/>
+      <strong>🧭 Pioneer Minke Whale</strong><br/>
+      <sub>Legendary · Pre-Launch Beta Exclusive</sub>
+    </td>
+    <td align="center" width="240">
+      <img src="docs/images/pioneer_minke_fever.png" alt="Pioneer Minke Whale - Fever Form" width="185" /><br/>
+      <strong>⚓ Fever Form (Age of Discovery)</strong><br/>
+      <sub>Sets sail with a golden compass & miniature Santa Maria!</sub>
+    </td>
+  </tr>
+</table>
+
+An exclusive Legendary whale gifted only to early explorers who help open the seas of **DEEP HUM** during the **Pre-Launch Beta Test**!
+
+- **How to Unlock**: Complete **`Settings → Google Account Link`** and reach **`1,200m` max depth** before the official launch.
+- **Reward Delivery**: **Automatically unlocked** the moment both conditions are met, with an instant reward popup *(no promo code needed · yours to keep permanently after launch)*.
+- **Event Window**: Available until official launch *(official launch date will be announced 2 weeks in advance)*.
 
 ---
 
