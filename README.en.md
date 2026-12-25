@@ -362,12 +362,11 @@ Play full-screen directly from your home screen or desktop without an app store 
 > **DEEP HUM** is currently running as a **Web (PWA) Test Service**. Some features may be temporarily unavailable or adjusted as we continue preparing for the full release.  
 > 🧭 **Pre-Launch Early Tester Perk**: Explorers who **link their Google Account and reach 1,200m depth before official launch** instantly unlock the exclusive Legendary **Pioneer Minke Whale**! *(Official launch date will be announced 2 weeks in advance.)*
 
-### Latest Update — [v1.2.1 (2026-12-26)](docs/updates/v1.2.1.en.md)
-- **👑 7,000-Point Imperial Ruby Track**: Unlocked **`6,000-pt` Golden Atlantis Temple Sea**, **`6,500-pt` Imperial Ruby Emperor Altar**, and **`7,000-pt` Imperial Ruby Bowhead Whale** alongside bespoke spouts and songs.
-- **🌌 10,000-Point Star Sapphire Track**: Added **`8,500-pt` Celestial Observatory Sea**, **`9,000-pt` Star Sapphire Celestial Throne Altar**, and **`10,000-pt` Star Sapphire Humpback Whale**.
-- **💎 Achievement Pearl Economy Rebalance**: Adjusted Pearl payouts across achievements and point milestones for healthier long-term progression.
+### Latest Update — [v1.2.2 (2026-12-26)](docs/updates/v1.2.2.en.md)
+- **💌 Friend Hearts & Two-Way Social Overhaul**: Fixed heart delivery & cloud sync, added **1 free + 4 tiered daily hearts (`1/2/2/4`) per friend**, **`Reply`** buttons in Heart Storage, direct **`Send Heart`** buttons + **delete confirmation** on friend cards, and **two-way mutual friend requests**.
+- **🌊 Sea Theme Polish**: Removed seagulls from the Mariana Abyssal Trench cave and enabled twinkling night stars for the Celestial Observatory Sea.
 
-👉 **[View Full v1.2.1 Patch Notes](docs/updates/v1.2.1.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
+👉 **[View Full v1.2.2 Patch Notes](docs/updates/v1.2.2.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
 
 ---
 
