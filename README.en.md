@@ -23,6 +23,10 @@
   <a href="https://www.youtube.com/channel/UCebNFGfK01jqyx_ACOleDFQ"><strong>SONAPOD Official YouTube Channel ↗</strong></a>
 </p>
 
+> **🧭 Pre-Launch Early Tester Exclusive — "Pioneer Minke Whale" Reward**  
+> All explorers who **link their Google Account** in Settings and **reach 1,200m depth before the official launch** will **immediately receive** the exclusive Legendary **Pioneer Minke Whale**!  
+> *(The official launch date will be announced 2 weeks in advance.)*
+
 ---
 
 ## About DEEP HUM
