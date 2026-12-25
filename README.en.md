@@ -362,11 +362,11 @@ Play full-screen directly from your home screen or desktop without an app store 
 > **DEEP HUM** is currently running as a **Web (PWA) Test Service**. Some features may be temporarily unavailable or adjusted as we continue preparing for the full release.  
 > 🧭 **Pre-Launch Early Tester Perk**: Explorers who **link their Google Account and reach 1,200m depth before official launch** instantly unlock the exclusive Legendary **Pioneer Minke Whale**! *(Official launch date will be announced 2 weeks in advance.)*
 
-### Latest Update — [v1.2.2 (2026-12-26)](docs/updates/v1.2.2.en.md)
-- **💌 Friend Hearts & Two-Way Social Overhaul**: Fixed heart delivery & cloud sync, added **1 free + 4 tiered daily hearts (`1/2/2/4`) per friend**, **`Reply`** buttons in Heart Storage, direct **`Send Heart`** buttons + **delete confirmation** on friend cards, and **two-way mutual friend requests**.
-- **🌊 Sea Theme Polish**: Removed seagulls from the Mariana Abyssal Trench cave and enabled twinkling night stars for the Celestial Observatory Sea.
+### Latest Update — [v1.2.3 (2026-12-26)](docs/updates/v1.2.3.en.md)
+- **🐋 Four New Natural Whales**: Welcomed the pure natural **Orca** *(Common)* alongside three distinct small baleen whales — **Eden's Whale** *(Common)*, **Pygmy Right Whale** *(Rare)*, and **Omura's Whale** *(Rare)*.
+- **📏 Biological Size Calibration**: Aligned whale scales across the roster with real-world adult body lengths.
 
-👉 **[View Full v1.2.2 Patch Notes](docs/updates/v1.2.2.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
+👉 **[View Full v1.2.3 Patch Notes](docs/updates/v1.2.3.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
 
 ---
 
