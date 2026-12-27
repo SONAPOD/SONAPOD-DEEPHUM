@@ -140,6 +140,22 @@ The rarer the whale, the deeper it hides. Dive, summon, and complete achievement
 
 ---
 
+## 📏 Whale Size, Hitbox & Difficulty Guide
+
+Every whale has **100% identical speed, oxygen, and sonar stats**—only the **species-proportional body scale (`0.74x ~ 1.72x`) and collision hitbox radius** change with real-world marine biology, letting you pick your preferred dodge difficulty! *(During Fever, hitboxes expand **`+14%`** on Common/Rare/Unique and **`+16%`** on Legendary whales for wider Pearl & krill sweeps.)*
+
+| Size Tier | Representative Natural Species | Size Scale | Normal Hitbox | Fever Hitbox | Dodge Difficulty |
+|---|---|---:|---:|---:|---|
+| **Tiny Dolphins & Porpoises** | Vaquita · Hector's · Porpoise · Baby Beluga · White-sided · Pink Dolphin | `0.74x ~ 0.84x` | `19.2 ~ 21.8px` | `21.9 ~ 25.3px` | ⭐ **Easy** *(Best for records)* |
+| **Small–Mid Dolphins & Beluga** | Bottlenose · Pygmy Sperm · Risso's · Adult Beluga · Narwhal | `0.86x ~ 1.04x` | `22.4 ~ 27.0px` | `25.5 ~ 31.4px` | ⭐⭐ **Normal** *(Balanced)* |
+| **Large Toothed & Small Baleen** | Pilot · False Killer · Pygmy Right · Beaked · Orca · Minke · Omura's | `1.06x ~ 1.32x` | `27.6 ~ 34.3px` | `31.4 ~ 39.8px` | ⭐⭐⭐ **Normal–Challenging** |
+| **Great Whales** | Eden's · Gray · Humpback · Southern Right · Sperm · Bowhead | `1.38x ~ 1.54x` | `35.9 ~ 40.0px` | `40.9 ~ 46.4px` | ⭐⭐⭐⭐ **Hard** *(Experienced)* |
+| **Colossal Rorquals** | Fin Whale · Blue Whale · Colossal Legendary Blue Whales | `1.60x ~ 1.72x` | `41.6 ~ 44.7px` | `47.4 ~ 51.9px` | ⭐⭐⭐⭐⭐ **Expert** *(Hardcore)* |
+
+👉 **[View Full Natural Species Size, Hitbox & Difficulty Table (`WHALE_SIZE_HITBOX_GUIDE.en.md`)](docs/WHALE_SIZE_HITBOX_GUIDE.en.md)**
+
+---
+
 ## Achievement Whales & Sea Themes
 
 Unlock special rewards purely through milestones—no Gacha required:
