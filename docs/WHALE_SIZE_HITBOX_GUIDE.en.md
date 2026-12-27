@@ -16,21 +16,21 @@
 | **Reef Canyon Safety Clearance** | Auto-calibrated to equipped whale | Minimum canyon passage width adapts automatically so even colossal whales never hit an impassable wall |
 
 > [!TIP]
-> **Small vs. Colossal — Strategic Risk-vs-Reward!**  
-> - **Normal Dodging → Smaller is Easier!** A slim hitbox (`19.2px+`) slips effortlessly between tight reef canyons, Jellyfish, Ink Octopuses, and Giant Squids—ideal for **deep-depth survival and distance records**.  
-> - **Fever Chomping & Pickup → Bigger is Stronger!** During Fever, you safely devour hazards for bonus Pearls and Combos. While colossal whales demand tighter dodging normally, once Fever ignites, their expanded hitbox (**up to `51.9px` — over 2.3× radius and 5× chomp area vs. the smallest tier!**) sweeps up huge swathes of Jellyfish, Pearls, and Krill!
+> **Small vs. Colossal — Dodge Advantage vs. Collection Advantage!**  
+> - **Dodge Advantage → Smaller is Best (`⭐⭐⭐⭐⭐`)!** A slim hitbox (`19.2px+`) slips effortlessly between tight reef canyons, Jellyfish, Ink Octopuses, and Giant Squids—ideal for **deep-depth survival and distance records**.  
+> - **Collection & Fever Advantage → Bigger is Best (`⭐⭐⭐⭐⭐`)!** Larger whales scoop up Pearls and Krill across a wider lane normally, and once Fever ignites, their expanded hitbox (**up to `51.9px` — over 2.3× radius and 5× area vs. the smallest tier!**) vacuums up huge swathes of Jellyfish, Pearls, and Combos!
 
 ---
 
-## 2. Dodge Difficulty vs. Fever Advantage (5 Tiers)
+## 2. Dodge Advantage vs. Collection Advantage (5 Tiers)
 
-| Size Tier | Size Scale | Normal Hitbox | Fever Hitbox | Dodge Difficulty *(Smaller = Easier)* | Fever Chomp & Sweep *(Bigger = Better)* | Playstyle & Recommendation |
+| Size Tier | Size Scale | Normal Hitbox | Fever Hitbox | Dodge Advantage *(Smaller = Better)* | Collection Advantage *(Bigger = Better · Incl. Fever)* | Playstyle & Recommendation |
 |---|---|---|---|---|---|---|
-| **Tier 1 · Tiny Dolphins & Porpoises** | `0.74x ~ 0.84x` | `19.2 ~ 21.8px` | `21.9 ~ 25.3px` | ⭐ **Easy** *(Best Dodge)* | ⭐ **Compact** *(Close-range chomp)* | Ultra-nimble through narrow reefs & swarms · **Best for beginners & depth records** |
-| **Tier 2 · Small–Mid Dolphins / Beluga / Narwhal** | `0.86x ~ 1.04x` | `22.4 ~ 27.0px` | `25.5 ~ 31.4px` | ⭐⭐ **Normal** | ⭐⭐ **Balanced** | Well-balanced dodging clearance and Fever/Pearl pickup sweep (**All-rounder**) |
-| **Tier 3 · Large Toothed & Small Baleen Whales** | `1.06x ~ 1.32x` | `27.6 ~ 34.3px` | `31.4 ~ 39.8px` | ⭐⭐⭐ **Normal–Challenging** | ⭐⭐⭐ **Wide** | Requires earlier steering in `650m+` zones · **Generous Fever & krill sweep** |
-| **Tier 4 · Great Whales** | `1.38x ~ 1.54x` | `35.9 ~ 40.0px` | `40.9 ~ 46.4px` | ⭐⭐⭐⭐ **Hard** | ⭐⭐⭐⭐ **Very Strong** | Demands crisp joystick control · **Huge Fever chomp & Pearl vacuum** |
-| **Tier 5 · Colossal Rorquals** | `1.60x ~ 1.72x` | `41.6 ~ 44.7px` | `47.4 ~ 51.9px` | ⭐⭐⭐⭐⭐ **Expert (Hardcore)** | ⭐⭐⭐⭐⭐ **Dominant!** | Tightest dodge challenge + **massive high-risk, high-reward Fever sweep!** |
+| **Tier 1 · Tiny Dolphins & Porpoises** | `0.74x ~ 0.84x` | `19.2 ~ 21.8px` | `21.9 ~ 25.3px` | ⭐⭐⭐⭐⭐ **Top** | ⭐ **Compact** | Ultra-nimble through narrow reefs & swarms · **Best for beginners & depth records** |
+| **Tier 2 · Small–Mid Dolphins / Beluga / Narwhal** | `0.86x ~ 1.04x` | `22.4 ~ 27.0px` | `25.5 ~ 31.4px` | ⭐⭐⭐⭐ **High** | ⭐⭐ **Moderate** | Safe dodging margin with steady pickup feel (**Beginner-friendly**) |
+| **Tier 3 · Large Toothed & Small Baleen Whales** | `1.06x ~ 1.32x` | `27.6 ~ 34.3px` | `31.4 ~ 39.8px` | ⭐⭐⭐ **Balanced** | ⭐⭐⭐ **Wide** | True midpoint between dodging comfort and Fever/Pearl sweep (**All-rounder**) |
+| **Tier 4 · Great Whales** | `1.38x ~ 1.54x` | `35.9 ~ 40.0px` | `40.9 ~ 46.4px` | ⭐⭐ **Low** | ⭐⭐⭐⭐ **Very High** | Demands crisp joystick control · **Huge Pearl/krill sweep & Fever chomp** |
+| **Tier 5 · Colossal Rorquals** | `1.60x ~ 1.72x` | `41.6 ~ 44.7px` | `47.4 ~ 51.9px` | ⭐ **Challenging** *(Hardcore)* | ⭐⭐⭐⭐⭐ **Top (Dominant!)** | Tightest dodge challenge + **massive high-risk, high-reward Fever & Pearl vacuum!** |
 
 ---
 

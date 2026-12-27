@@ -140,19 +140,19 @@ The rarer the whale, the deeper it hides. Dive, summon, and complete achievement
 
 ---
 
-## 📏 Whale Size, Hitbox & Difficulty Guide
+## 📏 Whale Size, Hitbox · Dodge vs. Collection Advantage
 
-Every whale has **100% identical speed, oxygen, and sonar stats**—only the **species-proportional body scale (`0.74x ~ 1.72x`) and collision hitbox radius** change with real-world marine biology, creating a fun risk-vs-reward choice:
-- **Normal Dodging → Smaller is Easier!** A slim hitbox glides through tight canyons and hazards with ease (ideal for depth records).
-- **Fever Chomping & Sweep → Bigger is Stronger!** During Fever, hitboxes expand **`+14%`** (Common/Rare/Unique) or **`+16%`** (Legendary), letting massive whales vacuum up wide swathes of Jellyfish, Pearls, and Krill!
+Every whale has **100% identical speed, oxygen, and sonar stats**—only the **species-proportional body scale (`0.74x ~ 1.72x`) and collision hitbox radius** trade off **Dodge Advantage** against **Collection Advantage**:
+- **Dodge Advantage → Smaller is Best!** A slim hitbox glides through tight canyons and hazards with ease (ideal for depth records).
+- **Collection Advantage → Bigger is Best!** A wider hitbox scoops up Pearls & Krill effortlessly and expands **`+14%`** (Legendary **`+16%`**) during Fever for massive Jellyfish chomping sweeps!
 
-| Size Tier | Representative Natural Species | Size Scale | Normal Hitbox | Fever Hitbox | Dodge Difficulty *(Smaller = Easier)* | Fever Advantage *(Bigger = Better)* |
+| Size Tier | Representative Natural Species | Size Scale | Normal Hitbox | Fever Hitbox | Dodge Advantage *(Smaller = Better)* | Collection Advantage *(Bigger = Better · Incl. Fever)* |
 |---|---|---:|---:|---:|---|---|
-| **Tiny Dolphins & Porpoises** | Vaquita · Hector's · Porpoise · Baby Beluga · White-sided · Pink Dolphin | `0.74x ~ 0.84x` | `19.2 ~ 21.8px` | `21.9 ~ 25.3px` | ⭐ **Easy** *(Best Dodge)* | ⭐ **Compact** |
-| **Small–Mid Dolphins & Beluga** | Bottlenose · Pygmy Sperm · Risso's · Adult Beluga · Narwhal | `0.86x ~ 1.04x` | `22.4 ~ 27.0px` | `25.5 ~ 31.4px` | ⭐⭐ **Normal** *(Balanced)* | ⭐⭐ **Balanced** |
-| **Large Toothed & Small Baleen** | Pilot · False Killer · Pygmy Right · Beaked · Orca · Minke · Omura's | `1.06x ~ 1.32x` | `27.6 ~ 34.3px` | `31.4 ~ 39.8px` | ⭐⭐⭐ **Normal–Challenging** | ⭐⭐⭐ **Wide** |
-| **Great Whales** | Eden's · Gray · Humpback · Southern Right · Sperm · Bowhead | `1.38x ~ 1.54x` | `35.9 ~ 40.0px` | `40.9 ~ 46.4px` | ⭐⭐⭐⭐ **Hard** *(Experienced)* | ⭐⭐⭐⭐ **Very Strong** |
-| **Colossal Rorquals** | Fin Whale · Blue Whale · Colossal Legendary Blue Whales | `1.60x ~ 1.72x` | `41.6 ~ 44.7px` | `47.4 ~ 51.9px` | ⭐⭐⭐⭐⭐ **Expert** *(Hardcore)* | ⭐⭐⭐⭐⭐ **Dominant!** |
+| **Tiny Dolphins & Porpoises** | Vaquita · Hector's · Porpoise · Baby Beluga · White-sided · Pink Dolphin | `0.74x ~ 0.84x` | `19.2 ~ 21.8px` | `21.9 ~ 25.3px` | ⭐⭐⭐⭐⭐ **Top** | ⭐ **Compact** |
+| **Small–Mid Dolphins & Beluga** | Bottlenose · Pygmy Sperm · Risso's · Adult Beluga · Narwhal | `0.86x ~ 1.04x` | `22.4 ~ 27.0px` | `25.5 ~ 31.4px` | ⭐⭐⭐⭐ **High** | ⭐⭐ **Moderate** |
+| **Large Toothed & Small Baleen** | Pilot · False Killer · Pygmy Right · Beaked · Orca · Minke · Omura's | `1.06x ~ 1.32x` | `27.6 ~ 34.3px` | `31.4 ~ 39.8px` | ⭐⭐⭐ **Balanced** | ⭐⭐⭐ **Wide** |
+| **Great Whales** | Eden's · Gray · Humpback · Southern Right · Sperm · Bowhead | `1.38x ~ 1.54x` | `35.9 ~ 40.0px` | `40.9 ~ 46.4px` | ⭐⭐ **Low** | ⭐⭐⭐⭐ **Very High** |
+| **Colossal Rorquals** | Fin Whale · Blue Whale · Colossal Legendary Blue Whales | `1.60x ~ 1.72x` | `41.6 ~ 44.7px` | `47.4 ~ 51.9px` | ⭐ **Challenging** *(Hardcore)* | ⭐⭐⭐⭐⭐ **Top (Dominant!)** |
 
 👉 **[View Full Natural Species Size, Hitbox & Difficulty Table (`WHALE_SIZE_HITBOX_GUIDE.en.md`)](docs/WHALE_SIZE_HITBOX_GUIDE.en.md)**
 
@@ -198,6 +198,12 @@ Customize your main Sanctuary's illustrated sky, waves, and seabed anytime under
 | **90 Days** *(3 Months)* | **Moonlit Sea** | Unique | Luminous silver full moon & starry midnight ocean |
 | **180 Days** *(6 Months)* | **Aurora Glacier** | Unique | Shimmering emerald-violet Northern Lights over polar waters |
 | **365 Days** *(1 Year)* | **Abyssal Galaxy** | Legendary | Swirling Milky Way nebula & golden crescent moon over cosmic waters |
+
+### Legendary Sea Sanctuary Collection
+
+![DEEP HUM Legendary Sea Sanctuaries](docs/images/legendary_sea_themes_preview_en.png)
+
+Every Legendary Sea features a unified single-canvas above-and-below-water illustration, a dedicated sculpted seabed, and matching reef pedestals synced 1:1 across both your Lobby and Friend Pod visits. *(See unlock requirements for each Legendary Sea in the [v1.3.0 Patch Notes](docs/updates/v1.3.0.en.md#-unified-legendary-sea-sanctuary-art-renewal).)*
 
 ---
 
