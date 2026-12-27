@@ -16,20 +16,21 @@
 | **Reef Canyon Safety Clearance** | Auto-calibrated to equipped whale | Minimum canyon passage width adapts automatically so even colossal whales never hit an impassable wall |
 
 > [!TIP]
-> **Fever Risk-vs-Reward!**  
-> During Fever, you plow safely through Jellyfish, Ink Octopuses, and Giant Squids for bonus Pearls. Larger whales face tighter dodging normally, but once Fever triggers, their expanded hitbox sweeps up wide swathes of Pearls and krill!
+> **Small vs. Colossal — Strategic Risk-vs-Reward!**  
+> - **Normal Dodging → Smaller is Easier!** A slim hitbox (`19.2px+`) slips effortlessly between tight reef canyons, Jellyfish, Ink Octopuses, and Giant Squids—ideal for **deep-depth survival and distance records**.  
+> - **Fever Chomping & Pickup → Bigger is Stronger!** During Fever, you safely devour hazards for bonus Pearls and Combos. While colossal whales demand tighter dodging normally, once Fever ignites, their expanded hitbox (**up to `51.9px` — over 2.3× radius and 5× chomp area vs. the smallest tier!**) sweeps up huge swathes of Jellyfish, Pearls, and Krill!
 
 ---
 
-## 2. Difficulty Breakdown by Size Tier (5 Tiers)
+## 2. Dodge Difficulty vs. Fever Advantage (5 Tiers)
 
-| Size Tier | Size Scale | Normal Hitbox | Fever Hitbox | Dodge Difficulty | Playstyle & Recommendation |
-|---|---|---|---|---|---|
-| **Tier 1 · Tiny Dolphins & Porpoises** | `0.74x ~ 0.84x` | `19.2 ~ 21.8px` | `21.9 ~ 25.3px` | ⭐ **Easy** | Ultra-nimble through narrow reefs & jellyfish swarms · **Best for beginners & depth records** |
-| **Tier 2 · Small–Mid Dolphins / Beluga / Narwhal** | `0.86x ~ 1.04x` | `22.4 ~ 27.0px` | `25.5 ~ 31.4px` | ⭐⭐ **Normal** | Well-balanced dodging clearance and pearl/krill pickup radius |
-| **Tier 3 · Large Toothed & Small Baleen Whales** | `1.06x ~ 1.32x` | `27.6 ~ 34.3px` | `31.4 ~ 39.8px` | ⭐⭐⭐ **Normal–Challenging** | Generous pickup sweep; requires earlier steering in `650m+` Ink Octopus zones |
-| **Tier 4 · Great Whales** | `1.38x ~ 1.54x` | `35.9 ~ 40.0px` | `40.9 ~ 46.4px` | ⭐⭐⭐⭐ **Hard** | Majestic presence & wide krill sweep; demands crisp joystick control in tight canyons |
-| **Tier 5 · Colossal Rorquals** | `1.60x ~ 1.72x` | `41.6 ~ 44.7px` | `47.4 ~ 51.9px` | ⭐⭐⭐⭐⭐ **Expert (Hardcore)** | Tightest dodge challenge + massive Fever sweep radius for veteran explorers |
+| Size Tier | Size Scale | Normal Hitbox | Fever Hitbox | Dodge Difficulty *(Smaller = Easier)* | Fever Chomp & Sweep *(Bigger = Better)* | Playstyle & Recommendation |
+|---|---|---|---|---|---|---|
+| **Tier 1 · Tiny Dolphins & Porpoises** | `0.74x ~ 0.84x` | `19.2 ~ 21.8px` | `21.9 ~ 25.3px` | ⭐ **Easy** *(Best Dodge)* | ⭐ **Compact** *(Close-range chomp)* | Ultra-nimble through narrow reefs & swarms · **Best for beginners & depth records** |
+| **Tier 2 · Small–Mid Dolphins / Beluga / Narwhal** | `0.86x ~ 1.04x` | `22.4 ~ 27.0px` | `25.5 ~ 31.4px` | ⭐⭐ **Normal** | ⭐⭐ **Balanced** | Well-balanced dodging clearance and Fever/Pearl pickup sweep (**All-rounder**) |
+| **Tier 3 · Large Toothed & Small Baleen Whales** | `1.06x ~ 1.32x` | `27.6 ~ 34.3px` | `31.4 ~ 39.8px` | ⭐⭐⭐ **Normal–Challenging** | ⭐⭐⭐ **Wide** | Requires earlier steering in `650m+` zones · **Generous Fever & krill sweep** |
+| **Tier 4 · Great Whales** | `1.38x ~ 1.54x` | `35.9 ~ 40.0px` | `40.9 ~ 46.4px` | ⭐⭐⭐⭐ **Hard** | ⭐⭐⭐⭐ **Very Strong** | Demands crisp joystick control · **Huge Fever chomp & Pearl vacuum** |
+| **Tier 5 · Colossal Rorquals** | `1.60x ~ 1.72x` | `41.6 ~ 44.7px` | `47.4 ~ 51.9px` | ⭐⭐⭐⭐⭐ **Expert (Hardcore)** | ⭐⭐⭐⭐⭐ **Dominant!** | Tightest dodge challenge + **massive high-risk, high-reward Fever sweep!** |
 
 ---
 
