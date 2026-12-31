@@ -386,12 +386,12 @@ Play full-screen directly from your home screen or desktop without an app store 
 > **DEEP HUM** is currently running as a **Web (PWA) Test Service**. Some features may be temporarily unavailable or adjusted as we continue preparing for the full release.  
 > 🧭 **Pre-Launch Early Tester Perk**: Explorers who **link their Google Account and reach 1,200m depth before official launch** instantly unlock the exclusive Legendary **Pioneer Minke Whale**! *(Official launch date will be announced 2 weeks in advance.)*
 
-### Latest Update — [v1.3.0 (2026-12-27)](docs/updates/v1.3.0.en.md)
-- **🎮 Redesigned In-Dive HUD & 3D WordArt**: Extra-wide fixed-size Oxygen & Fever gauges, star-to-flame Fever ignition, box-free 3D WordArt for Combo & Chomp Fever, quick Sound/Mute toggle under Pause, and crisp `Jua` in-game typography.
-- **👑 Royal Ocean Lead Crown & New Opening Art**: Added a hand-painted golden crown emblem above your Lead Whale across Lobby & Friend Pod visits alongside a refreshed sunlit opening title screen.
-- **🌊 Unified Legendary Sea Sanctuaries & Species Hitboxes**: Reimagined Legendary Sea themes as single-canvas above/below-water scenes with dedicated seabeds & pedestals, introduced biological size-linked hitboxes, and tuned Angel/Mage achievement thresholds.
+### Latest Update — [v1.3.5 (2026-12-31)](docs/updates/v1.3.5.en.md)
+- **📖 Whale Codex Dual Tracking & Discovery Silhouette Lift**: Added dual Owned/Discovered progress bars and an `All / Owned / Discovered / Undiscovered` filter; discovering a whale in the deep sea immediately lifts its dark silhouette even with 0 shards. *(Expanded detail popups display both Owned & Discovered badges.)*
+- **📡 3-Layer Cascading Sonar & Speed-Predictive Abyssal Scan**: Upgraded sonar into fast 3-layer acoustic ripples that factor in your dive speed to pre-illuminate upcoming dark abyssal rows with smooth lingering light.
+- **🎨 Unified Controls, Storybook Canyon Walls, Persistent Water-Gazing & 60fps Optimization**: Unified Deep-Sea Glass dive controls, theme-adaptive drop-off cliff & modular canyon walls, kelp krill bubble pop-out, hydro-cocoon slingshot, screen-lock persistent Water-Gazing, 100% opt-in rewarded ads (5x/day), and 60fps frame stability.
 
-👉 **[View Full v1.3.0 Patch Notes](docs/updates/v1.3.0.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
+👉 **[View Full v1.3.5 Patch Notes](docs/updates/v1.3.5.en.md)** · **[All Version History (`docs/updates/`)](docs/updates/README.en.md)**
 
 ---
 
