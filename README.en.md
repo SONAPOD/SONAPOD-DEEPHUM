@@ -207,41 +207,7 @@ Every Legendary Sea features a unified single-canvas above-and-below-water illus
 
 ---
 
-## 🎄 2026 Christmas Limited Event (Through Dec 31)
-
-<table align="center">
-  <tr>
-    <td align="center" width="185">
-      <img src="docs/images/santa_whale.png" alt="Santa Whale" width="145" /><br/>
-      <strong>Santa Whale</strong><br/>
-      <sub>Unique · Holiday Limited</sub>
-    </td>
-    <td align="center" width="185">
-      <img src="docs/images/rudolph_dolphin.png" alt="Rudolph Dolphin" width="145" /><br/>
-      <strong>Rudolph Dolphin</strong><br/>
-      <sub>Unique · Holiday Limited</sub>
-    </td>
-    <td align="center" rowspan="2" width="235">
-      <img src="docs/images/santa_village_ingame_preview.png" alt="Arctic Santa Village Sea Theme with Santa Whale and Rudolph Dolphin in-game" width="215" /><br/>
-      <strong>❄️ Live In-Game Preview</strong><br/>
-      <sub>All 3 Holiday Gifts Equipped</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2">
-      <img src="docs/images/sky_santa_village.jpg" alt="Snowy Arctic Santa Village Sea Theme" width="350" /><br/>
-      <strong>Arctic Santa Village Sea</strong><br/>
-      <sub>Snowing Limited Sanctuary Theme</sub>
-    </td>
-  </tr>
-</table>
-
-Link your **Google Account** and log in on or before **December 31, 2026** to automatically receive all 3 limited holiday gifts for free: **Santa Whale *(Unique)*, Rudolph Dolphin *(Unique)*, and the Snowy Arctic Santa Village Sea Theme**!  
-*(Already linked? Just open the game during the event to claim all 3 automatically!)*
-
----
-
-## 🌅 2027 New Year Season Preview (Jan 1 – Feb 16)
+## 🌅 2027 New Year Season Live Now! (Jan 1 – Feb 16)
 
 Welcome the **Year of the Red Sheep & First Sunrise** in DEEP HUM's **2027 New Year Season (`Jan 1 – Feb 16, 2027`)**!  
 Season rankings are tracked **completely separately from All-Time leaderboards**, so every explorer starts fresh from `0m` on New Year's Day.
