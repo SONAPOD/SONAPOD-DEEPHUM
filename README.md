@@ -369,4 +369,4 @@ DEEP HUM 공식 안내 페이지를 방문해 주신 탐험가님께 드리는 �
 - **YouTube 공식 채널**: https://www.youtube.com/channel/UCebNFGfK01jqyx_ACOleDFQ
 - **이메일**: contact@sonapod-studio.com
 
-© 2026 SONAPOD Studio
+© 2026–2027 SONAPOD Studio. All Rights Reserved. · 모든 이미지·캐릭터·문서의 저작권은 SONAPOD Studio에 귀속됩니다. ([LICENSE](LICENSE))

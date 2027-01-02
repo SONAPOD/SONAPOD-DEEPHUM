@@ -367,4 +367,4 @@ Play full-screen directly from your home screen or desktop without an app store 
 - **YouTube Channel**: https://www.youtube.com/channel/UCebNFGfK01jqyx_ACOleDFQ
 - **Email**: contact@sonapod-studio.com
 
-© 2026 SONAPOD Studio
+© 2026–2027 SONAPOD Studio. All Rights Reserved. · All artwork, characters, and documentation are proprietary to SONAPOD Studio. ([LICENSE](LICENSE))
